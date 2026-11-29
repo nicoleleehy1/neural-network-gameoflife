@@ -32,7 +32,7 @@ CONFIGS = {
     "haiku-5.5": ("anthropic/claude-haiku-5.5", "high"),
     "glm-5.3": ("z-ai/glm-5.3", "high"),
 }
-BUDGET = 45.0   # dollars; the run stops starting new calls past this
+BUDGET = 45.0   # dollars per run; the run stops starting new calls past this
 
 
 def load(name):
@@ -109,6 +109,28 @@ def build_hard_items():
     return items
 
 
+def build_ladder_items(widths=None):
+    """Task 1 up the size ladder: one disguised network per rule per width."""
+    nets = load("ladder.json")
+    items = []
+    for m in sorted({n["m"] for n in nets}):
+        if widths and m not in widths:
+            continue
+        zoo = []
+        for n in nets:
+            if n["m"] != m:
+                continue
+            n = dict(n, weights=tasks.rounded(tasks.disguise(n["weights"], seed=n["seed"])))
+            if tasks.implements(n["weights"], parse_rule(n["rule"])):
+                zoo.append(n)
+        for it in tasks.task1_items(zoo, sorted({n["rule"] for n in zoo}), per_rule=1, seed=m):
+            it["id"] = it["id"].replace("t1-", f"t1-m{m}-")
+            it["condition"] = f"ladder_m{m}"
+            it["m"] = m
+            items.append(it)
+    return items
+
+
 def score(item, text):
     t = item["task"]
     if t == 1:
@@ -156,17 +178,17 @@ def score(item, text):
                 "summary": blob.get("summary")}
 
 
-def run(config, items, spent):
+def run(config, items, spent, max_tokens=64000, workers=6):
     model, effort = CONFIGS[config]
 
     def one(it):
         if spent[0] > BUDGET:
             return {"text": "", "error": "budget", "cost": 0.0}
-        r = ask(model, it["prompt"], effort)
+        r = ask(model, it["prompt"], effort, max_tokens=max_tokens)
         spent[0] += r.get("cost") or 0.0
         return r
 
-    with ThreadPoolExecutor(6) as pool:
+    with ThreadPoolExecutor(workers) as pool:
         answers = list(pool.map(one, items))
     rows = []
     for it, r in zip(items, answers):
@@ -215,8 +237,44 @@ if __name__ == "__main__":
     ap.add_argument("--models", nargs="*", default=[])
     ap.add_argument("--all", action="store_true")
     ap.add_argument("--hard", action="store_true", help="the disguised and wide round")
+    ap.add_argument("--tasks", nargs="*", type=int, help="only these tasks (to save money)")
+    ap.add_argument("--ladder", nargs="*", type=int, help="task 1 up the size ladder, at these widths")
+    ap.add_argument("--rules", nargs="*", help="ladder: only these rules")
+    ap.add_argument("--budget", type=float, help="dollars for this run")
+    ap.add_argument("--max-tokens", type=int, default=64000)
     a = ap.parse_args()
     names = list(CONFIGS) if a.all else a.models
+
+    if a.ladder is not None:
+        items = build_ladder_items(a.ladder)
+        if a.rules:
+            items = [i for i in items if i["rule"] in a.rules]
+        if a.budget:
+            BUDGET = a.budget
+        print(f"{len(items)} ladder items per model")
+        path = os.path.join(ROOT, "results", "stage4_ladder_models.json")
+        prev = json.load(open(path)) if os.path.exists(path) else {"models": {}}
+        spent = [0.0]
+        for name in names:
+            rows = run(name, items, spent, a.max_tokens, workers=3)
+            old = {r["id"]: r for r in prev["models"].get(name, {}).get("rows", [])}
+            old.update({r["id"]: r for r in rows})
+            rows = list(old.values())
+            summary = {}
+            for r_ in rows:
+                if r_["error"]:
+                    continue
+                m = int(r_["id"].split("-")[1][1:])
+                summary.setdefault(m, []).append(r_["correct"])
+            prev["models"][name] = {"openrouter_id": CONFIGS[name][0], "effort": CONFIGS[name][1],
+                                    "accuracy_by_m": {str(m): float(np.mean(v)) for m, v in sorted(summary.items())},
+                                    "n_by_m": {str(m): len(v) for m, v in sorted(summary.items())},
+                                    "cost": round(sum(r_["cost"] or 0 for r_ in rows), 4),
+                                    "rows": rows}
+            print(name, json.dumps(prev["models"][name]["accuracy_by_m"]), f"${spent[0]:.2f}")
+        with open(path, "w") as fh:
+            json.dump(prev, fh, indent=1)
+        sys.exit()
 
     if a.hard:
         items = build_hard_items()
@@ -242,7 +300,8 @@ if __name__ == "__main__":
     prev = json.load(open(path)) if os.path.exists(path) else {"models": {}}
     spent = [0.0]
     for name in names:
-        rows = run(name, items, spent)
+        mine = [i for i in items if not a.tasks or i["task"] in a.tasks]
+        rows = run(name, mine, spent)
         s = summarise(rows)
         prev["models"][name] = {"openrouter_id": CONFIGS[name][0], "effort": CONFIGS[name][1],
                                 "summary": s, "rows": rows}

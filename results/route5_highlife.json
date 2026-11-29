@@ -1,0 +1,243 @@
+{
+ "steps": 20000,
+ "donor_m": 4,
+ "arms": {
+  "life_counter_frozen": {
+   "perfect": 1,
+   "runs": 8,
+   "median_err": 0.039560546875,
+   "detail": [
+    {
+     "m": 4,
+     "seed": 700,
+     "dens": null,
+     "act": "relu",
+     "steps": 20000,
+     "err": 0.0,
+     "ok": true
+    },
+    {
+     "m": 4,
+     "seed": 701,
+     "dens": null,
+     "act": "relu",
+     "steps": 20000,
+     "err": 0.0375390625,
+     "ok": false
+    },
+    {
+     "m": 4,
+     "seed": 702,
+     "dens": null,
+     "act": "relu",
+     "steps": 20000,
+     "err": 0.06228515625,
+     "ok": false
+    },
+    {
+     "m": 4,
+     "seed": 703,
+     "dens": null,
+     "act": "relu",
+     "steps": 20000,
+     "err": 0.033671875,
+     "ok": false
+    },
+    {
+     "m": 4,
+     "seed": 704,
+     "dens": null,
+     "act": "relu",
+     "steps": 20000,
+     "err": 0.07931640625,
+     "ok": false
+    },
+    {
+     "m": 4,
+     "seed": 705,
+     "dens": null,
+     "act": "relu",
+     "steps": 20000,
+     "err": 0.04158203125,
+     "ok": false
+    },
+    {
+     "m": 4,
+     "seed": 706,
+     "dens": null,
+     "act": "relu",
+     "steps": 20000,
+     "err": 0.03412109375,
+     "ok": false
+    },
+    {
+     "m": 4,
+     "seed": 707,
+     "dens": null,
+     "act": "relu",
+     "steps": 20000,
+     "err": 0.0424609375,
+     "ok": false
+    }
+   ]
+  },
+  "random_frozen": {
+   "perfect": 0,
+   "runs": 8,
+   "median_err": 0.15059570312499998,
+   "detail": [
+    {
+     "m": 4,
+     "seed": 750,
+     "dens": null,
+     "act": "relu",
+     "steps": 20000,
+     "err": 0.146015625,
+     "ok": false
+    },
+    {
+     "m": 4,
+     "seed": 751,
+     "dens": null,
+     "act": "relu",
+     "steps": 20000,
+     "err": 0.20435546875,
+     "ok": false
+    },
+    {
+     "m": 4,
+     "seed": 752,
+     "dens": null,
+     "act": "relu",
+     "steps": 20000,
+     "err": 0.17142578125,
+     "ok": false
+    },
+    {
+     "m": 4,
+     "seed": 753,
+     "dens": null,
+     "act": "relu",
+     "steps": 20000,
+     "err": 0.1384375,
+     "ok": false
+    },
+    {
+     "m": 4,
+     "seed": 754,
+     "dens": null,
+     "act": "relu",
+     "steps": 20000,
+     "err": 0.15912109375,
+     "ok": false
+    },
+    {
+     "m": 4,
+     "seed": 755,
+     "dens": null,
+     "act": "relu",
+     "steps": 20000,
+     "err": 0.15408203125,
+     "ok": false
+    },
+    {
+     "m": 4,
+     "seed": 756,
+     "dens": null,
+     "act": "relu",
+     "steps": 20000,
+     "err": 0.147109375,
+     "ok": false
+    },
+    {
+     "m": 4,
+     "seed": 757,
+     "dens": null,
+     "act": "relu",
+     "steps": 20000,
+     "err": 0.138359375,
+     "ok": false
+    }
+   ]
+  },
+  "from_scratch": {
+   "perfect": 2,
+   "runs": 8,
+   "median_err": 0.035048828125,
+   "detail": [
+    {
+     "m": 4,
+     "seed": 800,
+     "dens": null,
+     "act": "relu",
+     "steps": 20000,
+     "err": 0.04017578125,
+     "ok": false
+    },
+    {
+     "m": 4,
+     "seed": 801,
+     "dens": null,
+     "act": "relu",
+     "steps": 20000,
+     "err": 0.04716796875,
+     "ok": false
+    },
+    {
+     "m": 4,
+     "seed": 802,
+     "dens": null,
+     "act": "relu",
+     "steps": 20000,
+     "err": 0.029921875,
+     "ok": false
+    },
+    {
+     "m": 4,
+     "seed": 803,
+     "dens": null,
+     "act": "relu",
+     "steps": 20000,
+     "err": 0.05619140625,
+     "ok": false
+    },
+    {
+     "m": 4,
+     "seed": 804,
+     "dens": null,
+     "act": "relu",
+     "steps": 20000,
+     "err": 0.0,
+     "ok": true
+    },
+    {
+     "m": 4,
+     "seed": 805,
+     "dens": null,
+     "act": "relu",
+     "steps": 20000,
+     "err": 0.0,
+     "ok": true
+    },
+    {
+     "m": 4,
+     "seed": 806,
+     "dens": null,
+     "act": "relu",
+     "steps": 20000,
+     "err": 0.05275390625,
+     "ok": false
+    },
+    {
+     "m": 4,
+     "seed": 807,
+     "dens": null,
+     "act": "relu",
+     "steps": 20000,
+     "err": 0.00755859375,
+     "ok": false
+    }
+   ]
+  }
+ }
+}

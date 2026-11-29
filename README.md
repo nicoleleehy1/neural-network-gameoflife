@@ -110,6 +110,45 @@ layer stays between 1.1 and 2.3 while the width goes from 2 to 32. Wider
 networks carry one to four clean counters and fill the rest with noise. The
 circuit stays the size of the rule however much room it is given.
 
+**Route 4, predicting the fate instead of the next frame.** Asking whether a
+starting board will still be changing later, with labels from running the
+simulation. The answer depends entirely on which boards you ask about, so the
+experiment walks five nested density windows with the same eight-channel
+network on each, and logistic regression on nineteen hand-chosen statistics
+alongside as a control.
+
+| density window | boards | threshold | network | hand features | coin |
+| --- | --- | --- | --- | --- | --- |
+| all densities | 5981 | 29 | 0.907 | 0.904 | 0.500 |
+| 0.05 - 0.70 | 3896 | 77 | 0.698 | 0.642 | 0.519 |
+| 0.10 - 0.60 | 2974 | 94 | 0.594 | 0.499 | 0.529 |
+| 0.15 - 0.55 | 2349 | 98 | 0.532 | 0.522 | 0.567 |
+| 0.25 - 0.45 | 1222 | 103 | 0.421 | 0.521 | 0.579 |
+
+Across all densities it looks like a solved problem, and it is not: the network
+is reading the live density and little else. Very sparse boards die of
+loneliness and very dense ones of overcrowding, and once those are gone there
+is nothing left to read. By the narrowest window the network is below the coin,
+which is what a constant predictor looks like when it picks the wrong constant
+— its prediction spread falls 0.42, 0.18, 0.07, 0.015, 0.0015 down the ladder,
+so it is visibly giving up rather than guessing.
+
+The control is what makes this a statement about Life rather than about the
+network. Hand-rolled logistic regression tracks the network down the whole
+ladder and lands at chance in the same place, and inside the band density
+correlates 0.04 with lifespan. A wider network trained three times as long
+scores the same on the widest rung (0.917 against 0.920), so the ceiling is not
+capacity.
+
+The sharpest version is the five-cell test. The r-pentomino runs 67
+generations; moving one of its cells can cut that to 1. Every such variant has
+the same density, so the network — which only has density — predicts the same
+thing for all sixteen and gets the r-pentomino itself wrong, with a prediction
+spread of 0.0001. This is the undecidability showing up as a measurement:
+whether a pattern settles is not a function of any coarse property of the
+starting state, and a classifier restricted to coarse properties has to fail
+exactly here.
+
 **Route 5, transfer to HighLife.** Three arms at `m = 4`, eight runs each,
 retraining on B36/S23:
 
@@ -134,6 +173,31 @@ necessary nor sufficient — but when it leads, it leads.
 (Both "a counter formed" and "the error fell" are threshold definitions:
 neighbour spread under 0.2, and cell error under 1%. The ordering holds for any
 reasonable choice of the two.)
+
+**Replicating the 2026 activation paper.** The same comparison at minimal
+width, ten activations, sixteen seeds each, counting runs that get every cell
+of fifty unseen boards right.
+
+| activation | perfect here | rate | paper's rate |
+| --- | --- | --- | --- |
+| poly2 | 15/16 | 0.94 | 1.00 |
+| square | 12/16 | 0.75 | 0.94 |
+| prelu | 7/16 | 0.44 | 0.97 |
+| silu | 6/16 | 0.38 | 0.94 |
+| leaky relu | 4/16 | 0.25 | 0.25 |
+| relu | 3/16 | 0.19 | 0.00 |
+| sigmoid | 3/16 | 0.19 | 0.00 |
+| celu | 1/16 | 0.06 | 0.06 |
+| root square | 0/16 | 0.00 | 0.50 |
+| tanh | 0/16 | 0.00 | 0.00 |
+
+The headline replicates: replacing relu with a learnable degree-2 polynomial
+takes the 25-weight network from almost never learning Life to almost always.
+The ordering agrees at both ends. It disagrees in the middle — prelu and root
+square do much worse here, relu and sigmoid slightly better — which is the
+training loop rather than the activation: this one draws a fresh soup every
+step instead of looping over a fixed set, which is also why relu reaches 3/16
+in route 1 where they report 0.
 
 Numbers above come from the matching files in `results/`.
 

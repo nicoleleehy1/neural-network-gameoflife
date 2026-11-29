@@ -163,3 +163,22 @@ if __name__ == "__main__":
         if name.startswith("test_"):
             fn()
             print("ok", name)
+
+
+def test_baseline_learns_a_feature_it_can_see():
+    """The control must be able to fit something it has the features for.
+
+    Density is feature 0, so "is this board more than half alive" should be
+    nearly perfect. This guards the control itself: if it scored at chance on
+    route 4 because of a bug here, that would look like evidence about Life.
+    """
+    from life import baseline
+    rng = np.random.default_rng(3)
+    x = soups(400, 16, rng)
+    y = (x.reshape(len(x), -1).mean(1) > 0.5).astype(float)
+    model = baseline.fit(x, y)
+    assert baseline.accuracy(model, x, y) > 0.97
+
+    # and it must not fit a target that is independent of the board
+    noise = rng.integers(0, 2, len(x)).astype(float)
+    assert baseline.accuracy(baseline.fit(x, noise), x, noise) < 0.75

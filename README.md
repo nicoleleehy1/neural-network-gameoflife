@@ -49,6 +49,7 @@ as converged only if it predicts every cell of 50 unseen boards correctly.
 | `results/` | the numbers, as json, for the figures to read |
 | `weights/` | networks that converged, kept so figures and later experiments use the same ones |
 | `tests/` | the checks that would have caught every bug this code has had |
+| `llm/` | stage 4: the weight-reading tasks, baselines, OpenRouter runner, and every model answer in `llm/cache/` |
 
 ## Running it
 
@@ -61,6 +62,13 @@ python experiments/route2_probe.py     # reads weights/converged.json
 python experiments/route3_features.py
 python experiments/route5_highlife.py
 python experiments/route6_forming.py
+
+# stage 4 (needs OPENROUTER_API_KEY; cached answers are reused, so a rerun is free)
+python experiments/stage4_zoo.py            # m = 2 rule zoo; add 4 for the m = 4 zoo
+python experiments/stage4_ladder.py         # the size ladder, 305 to 17,425 weights
+python -m llm.run --models haiku-5.5        # tasks 1 to 5
+python -m llm.run --hard --models haiku-5.5 # disguised weights and the m = 4 zoo
+python -m llm.run --ladder --models haiku-5.5
 ```
 
 ## Findings so far
@@ -198,6 +206,104 @@ square do much worse here, relu and sigmoid slightly better — which is the
 training loop rather than the activation: this one draws a fresh soup every
 step instead of looping over a fixed set, which is also why relu reaches 3/16
 in route 1 where they report 0.
+
+## Stage 4: a controlled weight-reading benchmark
+
+This is a separate experiment from the routes above, and from the
+[weight-space programming](https://rikiyat.github.io/blog/weight-space-programming/)
+post that prompted it. That post reports a frontier model naming the game a
+17,253-weight Pong policy plays from its raw weights, one network per claim,
+with no control. Here every question has an exact answer computed from the
+network, networks are disguised so they cannot be recognised by shape, and the
+same question is asked at sizes from 25 to 17,425 weights. The networks are the
+same architecture as above, trained on six Life-like rules (B3/S23, B2/S,
+B23/S, B34/S34, B3/S12345, B3/S012345678) and kept only if exact on all 512
+neighbourhoods after rounding to three decimals.
+
+**The size ladder.** Haiku 5.5, asked which of the six rules a disguised
+network runs (chance 1 in 6), one network per rule at each size:
+
+| width | weights | right | ran out of tokens (64k) | mean output tokens | cost |
+| --- | --- | --- | --- | --- | --- |
+| m=4 | 121 | 6/6 | 0 | 18,058 | $0.19 with the rest of the hard round |
+| m=8 | 305 | 6/6 | 0 | 22,860 | $0.07 |
+| m=16 | 865 | 5/6 | 1 | 42,851 | $0.13 |
+| m=32 | 2,753 | 0/6 | 6 | 64,000 | $0.20 |
+| m=64 | 9,601 | 1/6 | 0 | 27,744 | $0.12 |
+| m=88 | 17,425 | 1/6 | 0 | 15,106 | $0.10 |
+
+Its answers say how it does it: it picks neighbourhoods, works the network out
+layer by layer, and eliminates rules. That is running the network, not reading
+it, and it works up to about a thousand weights. At 2,753 it tries the same
+thing and runs out of room on every question; past that it stops early and
+lands at chance.
+
+**Disguising the weights.** `llm.tasks.disguise` scales every hidden unit's
+incoming weights by a random factor between 0.2 and 5 and its outgoing weights
+by the inverse, then shuffles the units. The function is unchanged; the
+recognisable shapes (eight equal neighbour weights, a zero centre) are gone. On
+the small networks this preserved accuracy and cost effort:
+
+| question | plain | disguised |
+| --- | --- | --- |
+| name the rule, 53 weights (11 nets) | 11/11, 9,512 tokens | 11/11, 13,084 tokens |
+| run a board one step, 53 weights (4 nets) | 99.6% of cells, 19,047 tokens | 99.6% of cells, 33,202 tokens |
+| name the rule, 121 weights (6 nets) | | 6/6, 18,058 tokens |
+
+**The two frontier models at the cliff.** Fable 5.2 and GPT-6.2 Astra on the
+three 2,753-weight networks for B3/S23, B2/S and B34/S34, same prompt, reasoning
+effort high, answers capped at 32,000 tokens:
+
+| model | right | hit the token cap | cost |
+| --- | --- | --- | --- |
+| Fable 5.2 | 0/3, no answers | 3/3 | $4.23 |
+| GPT-6.2 Astra | 3/3 | 0/3 | $2.20 |
+| Haiku 5.5 (same three, 64k cap) | 0/3 | 3/3 | $0.10 |
+
+All three Fable calls were still working through the arithmetic when they hit
+the cap and returned no final answer. Astra answered all three correctly in
+10,000 to 16,000 tokens. One caveat matters here: each Astra answer says it
+evaluated all 512 neighbourhoods with Python and prints the code. No tools were
+given, and doing that by hand is around a million multiply-adds, far more than
+16,000 tokens of reasoning holds. So either it read the rule from the
+structure and presented the check as code, or something on the provider's
+side ran code. From the API response alone we cannot tell which, and three
+networks is too few to say more than that it got past the point where the
+other two stopped. The 17,425-weight rung was not run on either.
+
+**The small tasks, all six setups.** On 25 to 53 weight networks, scores over
+the calls that returned (some Opus calls failed for lack of credit and are left
+out, not counted wrong):
+
+| task | haiku-5.5 | glm-5.3 | opus-5.5 high | opus-5.5 low | baseline |
+| --- | --- | --- | --- | --- | --- |
+| 1. name the rule | 11/11 | 10/11 | 9/10 | 4/5 | chance 1/6, nearest neighbour 0.10, softmax regression 0.05 |
+| 2. one step, from weights (cell accuracy) | 0.996 | 0.680 | 1.000 (3) | 0.797 (1) | assume Life 0.797, copy the board 0.645 |
+| 2. one step, rule in English | 1.000 | 0.727 | 1.000 (2) | (0) | |
+| 3. fate after 20 generations, from weights | 10/12 | 8/12 | 7/7 | 5/5 | assume Life 9/12, always "something else" 5/12 |
+| 3. fate, rule in English | 12/12 | 11/12 | 4/4 | 5/5 | |
+| 4. describe the first layer (fields right) | 0.98 | 0.98 | 1.00 (1) | 0.98 (3) | |
+| 5. write the weights by hand (exact on 512) | 3/3 | 3/3 | not run | not run | |
+
+The baselines trained on the weight vectors themselves score at or below
+chance, so the rule is not readable off the overall shape of the numbers: a
+model that names it has to work it out. Haiku did nearly as well from weights as
+from the English rule (10/12 against 12/12 on fates, 0.996 against 1.000 on
+boards), which is the control that makes this a statement about
+reading weights rather than about simulating Life. Task 5 had Life written in
+25 weights, B34/S34 in 53 and HighLife in 121, each checked against all 512
+neighbourhoods. The one Opus-low answer to task 2 on a non-Life network gave
+the Life answer instead, which is the failure the assume-Life baseline exists
+to catch, but one answer is not a rate.
+
+**Spend.** OpenRouter reports $15.60 of usage on the account for all of stage
+4: $9.17 from the first $10 of credit, and $6.43 from the second $10 (Fable
+$4.23 and Astra $2.20, both on the 2,753-weight networks), leaving $4.40.
+Per call, as recorded in `llm/cache/`: Haiku $1.01, GLM $3.28, Opus high
+$2.19, Opus low $0.68, Fable $4.48 (including one $0.25 pilot), Astra $2.20,
+total $13.84. The other $1.76 went on answers that were not kept: GLM's first
+attempts that ran out of room at a 24,000-token cap and were asked again at
+64,000, and calls cut off by a dropped connection mid-run.
 
 Numbers above come from the matching files in `results/`.
 

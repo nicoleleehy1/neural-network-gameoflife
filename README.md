@@ -261,7 +261,11 @@ effort high, answers capped at 32,000 tokens:
 | Haiku 5.5 (same three, 64k cap) | 0/3 | 3/3 | $0.10 |
 
 All three Fable calls were still working through the arithmetic when they hit
-the cap and returned no final answer. Astra answered all three correctly in
+the cap and returned no final answer. Two follow-ups, on B3/S23 only: at 865
+weights Fable named the rule correctly in 29,368 tokens ($1.22), and given
+the 2,753-weight network again with twice the room (64,000 tokens) it hit the
+cap again with no answer ($2.69). So Fable tracks Haiku: it reads by running
+the network, which works at 865 weights and does not finish at 2,753. Astra answered all three correctly in
 10,000 to 16,000 tokens. One caveat matters here: each Astra answer says it
 evaluated all 512 neighbourhoods with Python and prints the code. No tools were
 given, and doing that by hand is around a million multiply-adds, far more than
@@ -296,14 +300,18 @@ neighbourhoods. The one Opus-low answer to task 2 on a non-Life network gave
 the Life answer instead, which is the failure the assume-Life baseline exists
 to catch, but one answer is not a rate.
 
-**Spend.** OpenRouter reports $15.60 of usage on the account for all of stage
-4: $9.17 from the first $10 of credit, and $6.43 from the second $10 (Fable
-$4.23 and Astra $2.20, both on the 2,753-weight networks), leaving $4.40.
-Per call, as recorded in `llm/cache/`: Haiku $1.01, GLM $3.28, Opus high
-$2.19, Opus low $0.68, Fable $4.48 (including one $0.25 pilot), Astra $2.20,
-total $13.84. The other $1.76 went on answers that were not kept: GLM's first
-attempts that ran out of room at a 24,000-token cap and were asked again at
-64,000, and calls cut off by a dropped connection mid-run.
+**Spend.** OpenRouter reports $19.50 of usage against $20.00 of credit (two
+$10 top-ups) for all of stage 4, leaving $0.50. In order: $9.17 before the
+second top-up (Haiku, GLM, Opus, one Fable pilot, the Haiku ladder), then Fable
+at 2,753 weights $4.23, Astra at 2,753 weights $2.20, and the two Fable
+follow-ups $3.91. Per model: Haiku $1.01, GLM $3.28, Opus high $2.19, Opus low
+$0.68, Fable $8.39 (including the $0.25 pilot), Astra $2.20, total $17.74 as
+recorded per call. The other $1.76 went on answers that were not kept: GLM's
+first attempts that ran out of room at a 24,000-token cap and were asked
+again at 64,000, and calls cut off by a dropped connection mid-run. The
+cache keeps only the latest answer to each prompt, so the 32k Fable attempt
+at B3/S23, 2,753 weights ($1.41), is in the results file but its text was
+replaced by the 64k retry.
 
 Numbers above come from the matching files in `results/`.
 

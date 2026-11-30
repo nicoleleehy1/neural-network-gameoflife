@@ -1,0 +1,10 @@
+{
+ "model": "z-ai/glm-5.3",
+ "effort": "high",
+ "max_tokens": 64000,
+ "text": "",
+ "finish": "length",
+ "prompt_tokens": 838,
+ "completion_tokens": 64000,
+ "cost": 0.089749298
+}

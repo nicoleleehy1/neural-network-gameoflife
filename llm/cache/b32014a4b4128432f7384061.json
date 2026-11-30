@@ -1,0 +1,10 @@
+{
+ "model": "z-ai/glm-5.3",
+ "effort": "high",
+ "max_tokens": 64000,
+ "text": "....##.#\n........\n........\n........\n#...#...\n........\n....#..#\n...#...#",
+ "finish": "stop",
+ "prompt_tokens": 795,
+ "completion_tokens": 59617,
+ "cost": 0.083606105
+}

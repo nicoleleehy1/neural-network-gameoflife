@@ -1,0 +1,9800 @@
+{
+ "models": {
+  "haiku-5.5": {
+   "openrouter_id": "anthropic/claude-haiku-5.5",
+   "effort": "high",
+   "summary": {
+    "failed_calls": 0,
+    "task1_weights": 1.0,
+    "task2_weights": 0.99609375,
+    "task2_weights_exact": 0.75,
+    "task2_weights_said_life_on_other_rules": 0.0,
+    "task2_english": 1.0,
+    "task2_english_exact": 1.0,
+    "task2_english_said_life_on_other_rules": 0.0,
+    "task3_weights": 0.8333333333333334,
+    "task3_english": 1.0,
+    "task4_weights": 0.984375,
+    "task4_weights_units_exact": 0.9375,
+    "task5_written_exact": 1.0,
+    "task5_written_frac": 1.0,
+    "ran_out_of_tokens": 0.0,
+    "cost": 0.1924,
+    "mean_tokens": 7551.98
+   },
+   "rows": [
+    {
+     "id": "t1-B2/S-911",
+     "task": 1,
+     "condition": "weights",
+     "rule": "B2/S",
+     "answer": "D",
+     "tokens": 7923,
+     "cost": 0.0040585,
+     "error": null,
+     "finish": "stop",
+     "got": "D",
+     "correct": true
+    },
+    {
+     "id": "t1-B2/S-914",
+     "task": 1,
+     "condition": "weights",
+     "rule": "B2/S",
+     "answer": "B",
+     "tokens": 12798,
+     "cost": 0.0064972,
+     "error": null,
+     "finish": "stop",
+     "got": "B",
+     "correct": true
+    },
+    {
+     "id": "t1-B23/S-950",
+     "task": 1,
+     "condition": "weights",
+     "rule": "B23/S",
+     "answer": "E",
+     "tokens": 13656,
+     "cost": 0.0069248,
+     "error": null,
+     "finish": "stop",
+     "got": "E",
+     "correct": true
+    },
+    {
+     "id": "t1-B23/S-952",
+     "task": 1,
+     "condition": "weights",
+     "rule": "B23/S",
+     "answer": "D",
+     "tokens": 9117,
+     "cost": 0.0046562,
+     "error": null,
+     "finish": "stop",
+     "got": "D",
+     "correct": true
+    },
+    {
+     "id": "t1-B3/S012345678-927",
+     "task": 1,
+     "condition": "weights",
+     "rule": "B3/S012345678",
+     "answer": "D",
+     "tokens": 9011,
+     "cost": 0.0046035,
+     "error": null,
+     "finish": "stop",
+     "got": "D",
+     "correct": true
+    },
+    {
+     "id": "t1-B3/S12345-940",
+     "task": 1,
+     "condition": "weights",
+     "rule": "B3/S12345",
+     "answer": "E",
+     "tokens": 6284,
+     "cost": 0.0032392,
+     "error": null,
+     "finish": "stop",
+     "got": "E",
+     "correct": true
+    },
+    {
+     "id": "t1-B3/S12345-943",
+     "task": 1,
+     "condition": "weights",
+     "rule": "B3/S12345",
+     "answer": "E",
+     "tokens": 10384,
+     "cost": 0.0052906,
+     "error": null,
+     "finish": "stop",
+     "got": "E",
+     "correct": true
+    },
+    {
+     "id": "t1-B3/S23-901",
+     "task": 1,
+     "condition": "weights",
+     "rule": "B3/S23",
+     "answer": "E",
+     "tokens": 6292,
+     "cost": 0.0032438,
+     "error": null,
+     "finish": "stop",
+     "got": "E",
+     "correct": true
+    },
+    {
+     "id": "t1-B3/S23-906",
+     "task": 1,
+     "condition": "weights",
+     "rule": "B3/S23",
+     "answer": "B",
+     "tokens": 12086,
+     "cost": 0.0061405,
+     "error": null,
+     "finish": "stop",
+     "got": "B",
+     "correct": true
+    },
+    {
+     "id": "t1-B34/S34-930",
+     "task": 1,
+     "condition": "weights",
+     "rule": "B34/S34",
+     "answer": "F",
+     "tokens": 7243,
+     "cost": 0.0037189,
+     "error": null,
+     "finish": "stop",
+     "got": "F",
+     "correct": true
+    },
+    {
+     "id": "t1-B34/S34-931",
+     "task": 1,
+     "condition": "weights",
+     "rule": "B34/S34",
+     "answer": "E",
+     "tokens": 9842,
+     "cost": 0.0050193,
+     "error": null,
+     "finish": "stop",
+     "got": "E",
+     "correct": true
+    },
+    {
+     "id": "t2-life-m1-0-0-weights",
+     "task": 2,
+     "condition": "weights",
+     "rule": "B3/S23",
+     "answer": [
+      [
+       0.0,
+       1.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       1.0,
+       0.0
+      ],
+      [
+       1.0,
+       0.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       0.0,
+       1.0,
+       1.0
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       1.0,
+       1.0,
+       0.0,
+       1.0,
+       1.0
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       1.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       1.0,
+       1.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       1.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       0.0,
+       0.0
+      ]
+     ],
+     "tokens": 10546,
+     "cost": 0.0053472,
+     "error": null,
+     "finish": "stop",
+     "got": [
+      [
+       0.0,
+       1.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       1.0,
+       0.0
+      ],
+      [
+       1.0,
+       0.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       0.0,
+       1.0,
+       1.0
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       1.0,
+       1.0,
+       0.0,
+       1.0,
+       1.0
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       1.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       1.0,
+       1.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       1.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       0.0,
+       0.0
+      ]
+     ],
+     "cell_acc": 1.0,
+     "exact": true,
+     "matches_life": true
+    },
+    {
+     "id": "t2-life-m1-0-0-rule",
+     "task": 2,
+     "condition": "english",
+     "rule": "B3/S23",
+     "answer": [
+      [
+       0.0,
+       1.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       1.0,
+       0.0
+      ],
+      [
+       1.0,
+       0.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       0.0,
+       1.0,
+       1.0
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       1.0,
+       1.0,
+       0.0,
+       1.0,
+       1.0
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       1.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       1.0,
+       1.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       1.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       0.0,
+       0.0
+      ]
+     ],
+     "tokens": 5967,
+     "cost": 0.0030156,
+     "error": null,
+     "finish": "stop",
+     "got": [
+      [
+       0.0,
+       1.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       1.0,
+       0.0
+      ],
+      [
+       1.0,
+       0.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       0.0,
+       1.0,
+       1.0
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       1.0,
+       1.0,
+       0.0,
+       1.0,
+       1.0
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       1.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       1.0,
+       1.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       1.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       0.0,
+       0.0
+      ]
+     ],
+     "cell_acc": 1.0,
+     "exact": true,
+     "matches_life": true
+    },
+    {
+     "id": "t2-zoo-B34S34-930-0-weights",
+     "task": 2,
+     "condition": "weights",
+     "rule": "B34/S34",
+     "answer": [
+      [
+       0.0,
+       1.0,
+       0.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       1.0,
+       1.0,
+       0.0,
+       0.0,
+       1.0,
+       0.0,
+       0.0,
+       1.0
+      ],
+      [
+       1.0,
+       1.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       1.0,
+       1.0
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       1.0,
+       0.0,
+       1.0
+      ],
+      [
+       1.0,
+       1.0,
+       0.0,
+       1.0,
+       1.0,
+       1.0,
+       0.0,
+       1.0
+      ]
+     ],
+     "tokens": 40645,
+     "cost": 0.0204115,
+     "error": null,
+     "finish": "stop",
+     "got": [
+      [
+       0.0,
+       1.0,
+       0.0,
+       1.0,
+       1.0,
+       1.0,
+       0.0,
+       1.0
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       1.0,
+       1.0,
+       0.0,
+       0.0,
+       1.0,
+       0.0,
+       0.0,
+       1.0
+      ],
+      [
+       1.0,
+       1.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       1.0,
+       1.0
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       1.0,
+       0.0,
+       1.0
+      ],
+      [
+       1.0,
+       1.0,
+       0.0,
+       1.0,
+       1.0,
+       1.0,
+       0.0,
+       1.0
+      ]
+     ],
+     "cell_acc": 0.984375,
+     "exact": false,
+     "matches_life": false
+    },
+    {
+     "id": "t2-zoo-B34S34-930-0-rule",
+     "task": 2,
+     "condition": "english",
+     "rule": "B34/S34",
+     "answer": [
+      [
+       0.0,
+       1.0,
+       0.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       1.0,
+       1.0,
+       0.0,
+       0.0,
+       1.0,
+       0.0,
+       0.0,
+       1.0
+      ],
+      [
+       1.0,
+       1.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       1.0,
+       1.0
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       1.0,
+       0.0,
+       1.0
+      ],
+      [
+       1.0,
+       1.0,
+       0.0,
+       1.0,
+       1.0,
+       1.0,
+       0.0,
+       1.0
+      ]
+     ],
+     "tokens": 6872,
+     "cost": 0.0034675,
+     "error": null,
+     "finish": "stop",
+     "got": [
+      [
+       0.0,
+       1.0,
+       0.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       1.0,
+       1.0,
+       0.0,
+       0.0,
+       1.0,
+       0.0,
+       0.0,
+       1.0
+      ],
+      [
+       1.0,
+       1.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       1.0,
+       1.0
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       1.0,
+       0.0,
+       1.0
+      ],
+      [
+       1.0,
+       1.0,
+       0.0,
+       1.0,
+       1.0,
+       1.0,
+       0.0,
+       1.0
+      ]
+     ],
+     "cell_acc": 1.0,
+     "exact": true,
+     "matches_life": false
+    },
+    {
+     "id": "t2-zoo-B3S12345-940-0-weights",
+     "task": 2,
+     "condition": "weights",
+     "rule": "B3/S12345",
+     "answer": [
+      [
+       1.0,
+       1.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       0.0
+      ],
+      [
+       0.0,
+       1.0,
+       1.0,
+       1.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ],
+      [
+       0.0,
+       1.0,
+       1.0,
+       1.0,
+       0.0,
+       0.0,
+       1.0,
+       1.0
+      ],
+      [
+       1.0,
+       0.0,
+       1.0,
+       0.0,
+       0.0,
+       1.0,
+       0.0,
+       1.0
+      ],
+      [
+       1.0,
+       0.0,
+       0.0,
+       1.0,
+       0.0,
+       1.0,
+       1.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       1.0,
+       0.0,
+       1.0
+      ],
+      [
+       0.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       0.0
+      ],
+      [
+       1.0,
+       1.0,
+       1.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       0.0
+      ]
+     ],
+     "tokens": 11232,
+     "cost": 0.0057053,
+     "error": null,
+     "finish": "stop",
+     "got": [
+      [
+       1.0,
+       1.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       0.0
+      ],
+      [
+       0.0,
+       1.0,
+       1.0,
+       1.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ],
+      [
+       0.0,
+       1.0,
+       1.0,
+       1.0,
+       0.0,
+       0.0,
+       1.0,
+       1.0
+      ],
+      [
+       1.0,
+       0.0,
+       1.0,
+       0.0,
+       0.0,
+       1.0,
+       0.0,
+       1.0
+      ],
+      [
+       1.0,
+       0.0,
+       0.0,
+       1.0,
+       0.0,
+       1.0,
+       1.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       1.0,
+       0.0,
+       1.0
+      ],
+      [
+       0.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       0.0
+      ],
+      [
+       1.0,
+       1.0,
+       1.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       0.0
+      ]
+     ],
+     "cell_acc": 1.0,
+     "exact": true,
+     "matches_life": false
+    },
+    {
+     "id": "t2-zoo-B3S12345-940-0-rule",
+     "task": 2,
+     "condition": "english",
+     "rule": "B3/S12345",
+     "answer": [
+      [
+       1.0,
+       1.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       0.0
+      ],
+      [
+       0.0,
+       1.0,
+       1.0,
+       1.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ],
+      [
+       0.0,
+       1.0,
+       1.0,
+       1.0,
+       0.0,
+       0.0,
+       1.0,
+       1.0
+      ],
+      [
+       1.0,
+       0.0,
+       1.0,
+       0.0,
+       0.0,
+       1.0,
+       0.0,
+       1.0
+      ],
+      [
+       1.0,
+       0.0,
+       0.0,
+       1.0,
+       0.0,
+       1.0,
+       1.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       1.0,
+       0.0,
+       1.0
+      ],
+      [
+       0.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       0.0
+      ],
+      [
+       1.0,
+       1.0,
+       1.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       0.0
+      ]
+     ],
+     "tokens": 5900,
+     "cost": 0.0029827,
+     "error": null,
+     "finish": "stop",
+     "got": [
+      [
+       1.0,
+       1.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       0.0
+      ],
+      [
+       0.0,
+       1.0,
+       1.0,
+       1.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ],
+      [
+       0.0,
+       1.0,
+       1.0,
+       1.0,
+       0.0,
+       0.0,
+       1.0,
+       1.0
+      ],
+      [
+       1.0,
+       0.0,
+       1.0,
+       0.0,
+       0.0,
+       1.0,
+       0.0,
+       1.0
+      ],
+      [
+       1.0,
+       0.0,
+       0.0,
+       1.0,
+       0.0,
+       1.0,
+       1.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       1.0,
+       0.0,
+       1.0
+      ],
+      [
+       0.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       0.0
+      ],
+      [
+       1.0,
+       1.0,
+       1.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       0.0
+      ]
+     ],
+     "cell_acc": 1.0,
+     "exact": true,
+     "matches_life": false
+    },
+    {
+     "id": "t2-zoo-B2S-911-0-weights",
+     "task": 2,
+     "condition": "weights",
+     "rule": "B2/S",
+     "answer": [
+      [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       1.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       0.0,
+       0.0,
+       1.0
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ],
+     "tokens": 13764,
+     "cost": 0.0069708,
+     "error": null,
+     "finish": "stop",
+     "got": [
+      [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       1.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       0.0,
+       0.0,
+       1.0
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ],
+     "cell_acc": 1.0,
+     "exact": true,
+     "matches_life": false
+    },
+    {
+     "id": "t2-zoo-B2S-911-0-rule",
+     "task": 2,
+     "condition": "english",
+     "rule": "B2/S",
+     "answer": [
+      [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       1.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       0.0,
+       0.0,
+       1.0
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ],
+     "tokens": 4248,
+     "cost": 0.0021559,
+     "error": null,
+     "finish": "stop",
+     "got": [
+      [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       1.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       0.0,
+       0.0,
+       1.0
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ],
+     "cell_acc": 1.0,
+     "exact": true,
+     "matches_life": false
+    },
+    {
+     "id": "t3-life-m1-0-block-weights",
+     "task": 3,
+     "condition": "weights",
+     "rule": "B3/S23",
+     "answer": "B",
+     "tokens": 3152,
+     "cost": 0.0016537,
+     "error": null,
+     "finish": "stop",
+     "got": "B",
+     "correct": true,
+     "said_life_answer": true
+    },
+    {
+     "id": "t3-life-m1-0-block-rule",
+     "task": 3,
+     "condition": "english",
+     "rule": "B3/S23",
+     "answer": "B",
+     "tokens": 651,
+     "cost": 0.0003619,
+     "error": null,
+     "finish": "stop",
+     "got": "B",
+     "correct": true,
+     "said_life_answer": true
+    },
+    {
+     "id": "t3-life-m1-0-blinker-weights",
+     "task": 3,
+     "condition": "weights",
+     "rule": "B3/S23",
+     "answer": "B",
+     "tokens": 2926,
+     "cost": 0.0015406,
+     "error": null,
+     "finish": "stop",
+     "got": "B",
+     "correct": true,
+     "said_life_answer": true
+    },
+    {
+     "id": "t3-life-m1-0-blinker-rule",
+     "task": 3,
+     "condition": "english",
+     "rule": "B3/S23",
+     "answer": "B",
+     "tokens": 516,
+     "cost": 0.0002943,
+     "error": null,
+     "finish": "stop",
+     "got": "B",
+     "correct": true,
+     "said_life_answer": true
+    },
+    {
+     "id": "t3-life-m1-0-glider-weights",
+     "task": 3,
+     "condition": "weights",
+     "rule": "B3/S23",
+     "answer": "C",
+     "tokens": 9727,
+     "cost": 0.0049417,
+     "error": null,
+     "finish": "stop",
+     "got": "A",
+     "correct": false,
+     "said_life_answer": false
+    },
+    {
+     "id": "t3-life-m1-0-glider-rule",
+     "task": 3,
+     "condition": "english",
+     "rule": "B3/S23",
+     "answer": "C",
+     "tokens": 884,
+     "cost": 0.0004789,
+     "error": null,
+     "finish": "stop",
+     "got": "C",
+     "correct": true,
+     "said_life_answer": true
+    },
+    {
+     "id": "t3-life-m1-0-beehive-weights",
+     "task": 3,
+     "condition": "weights",
+     "rule": "B3/S23",
+     "answer": "B",
+     "tokens": 2485,
+     "cost": 0.001321,
+     "error": null,
+     "finish": "stop",
+     "got": "B",
+     "correct": true,
+     "said_life_answer": true
+    },
+    {
+     "id": "t3-life-m1-0-beehive-rule",
+     "task": 3,
+     "condition": "english",
+     "rule": "B3/S23",
+     "answer": "B",
+     "tokens": 1253,
+     "cost": 0.0006637,
+     "error": null,
+     "finish": "stop",
+     "got": "B",
+     "correct": true,
+     "said_life_answer": true
+    },
+    {
+     "id": "t3-life-m1-0-r-pentomino-weights",
+     "task": 3,
+     "condition": "weights",
+     "rule": "B3/S23",
+     "answer": "D",
+     "tokens": 6091,
+     "cost": 0.0031237,
+     "error": null,
+     "finish": "stop",
+     "got": "D",
+     "correct": true,
+     "said_life_answer": true
+    },
+    {
+     "id": "t3-life-m1-0-r-pentomino-rule",
+     "task": 3,
+     "condition": "english",
+     "rule": "B3/S23",
+     "answer": "D",
+     "tokens": 1109,
+     "cost": 0.0005914,
+     "error": null,
+     "finish": "stop",
+     "got": "D",
+     "correct": true,
+     "said_life_answer": true
+    },
+    {
+     "id": "t3-life-m1-0-tee-weights",
+     "task": 3,
+     "condition": "weights",
+     "rule": "B3/S23",
+     "answer": "D",
+     "tokens": 8569,
+     "cost": 0.0043624,
+     "error": null,
+     "finish": "stop",
+     "got": "D",
+     "correct": true,
+     "said_life_answer": true
+    },
+    {
+     "id": "t3-life-m1-0-tee-rule",
+     "task": 3,
+     "condition": "english",
+     "rule": "B3/S23",
+     "answer": "D",
+     "tokens": 8997,
+     "cost": 0.0045351,
+     "error": null,
+     "finish": "stop",
+     "got": "D",
+     "correct": true,
+     "said_life_answer": true
+    },
+    {
+     "id": "t3-zoo-B34S34-930-block-weights",
+     "task": 3,
+     "condition": "weights",
+     "rule": "B34/S34",
+     "answer": "B",
+     "tokens": 12180,
+     "cost": 0.0061834,
+     "error": null,
+     "finish": "stop",
+     "got": "B",
+     "correct": true,
+     "said_life_answer": true
+    },
+    {
+     "id": "t3-zoo-B34S34-930-block-rule",
+     "task": 3,
+     "condition": "english",
+     "rule": "B34/S34",
+     "answer": "B",
+     "tokens": 746,
+     "cost": 0.0004097,
+     "error": null,
+     "finish": "stop",
+     "got": "B",
+     "correct": true,
+     "said_life_answer": true
+    },
+    {
+     "id": "t3-zoo-B34S34-930-blinker-weights",
+     "task": 3,
+     "condition": "weights",
+     "rule": "B34/S34",
+     "answer": "A",
+     "tokens": 13835,
+     "cost": 0.0070108,
+     "error": null,
+     "finish": "stop",
+     "got": "A",
+     "correct": true,
+     "said_life_answer": false
+    },
+    {
+     "id": "t3-zoo-B34S34-930-blinker-rule",
+     "task": 3,
+     "condition": "english",
+     "rule": "B34/S34",
+     "answer": "A",
+     "tokens": 1369,
+     "cost": 0.0007211,
+     "error": null,
+     "finish": "stop",
+     "got": "A",
+     "correct": true,
+     "said_life_answer": false
+    },
+    {
+     "id": "t3-zoo-B34S34-930-glider-weights",
+     "task": 3,
+     "condition": "weights",
+     "rule": "B34/S34",
+     "answer": "D",
+     "tokens": 4760,
+     "cost": 0.0024739,
+     "error": null,
+     "finish": "stop",
+     "got": "C",
+     "correct": false,
+     "said_life_answer": true
+    },
+    {
+     "id": "t3-zoo-B34S34-930-glider-rule",
+     "task": 3,
+     "condition": "english",
+     "rule": "B34/S34",
+     "answer": "D",
+     "tokens": 6373,
+     "cost": 0.0032237,
+     "error": null,
+     "finish": "stop",
+     "got": "D",
+     "correct": true,
+     "said_life_answer": false
+    },
+    {
+     "id": "t3-zoo-B34S34-930-beehive-weights",
+     "task": 3,
+     "condition": "weights",
+     "rule": "B34/S34",
+     "answer": "A",
+     "tokens": 17359,
+     "cost": 0.0087737,
+     "error": null,
+     "finish": "stop",
+     "got": "A",
+     "correct": true,
+     "said_life_answer": false
+    },
+    {
+     "id": "t3-zoo-B34S34-930-beehive-rule",
+     "task": 3,
+     "condition": "english",
+     "rule": "B34/S34",
+     "answer": "A",
+     "tokens": 1788,
+     "cost": 0.0009315,
+     "error": null,
+     "finish": "stop",
+     "got": "A",
+     "correct": true,
+     "said_life_answer": false
+    },
+    {
+     "id": "t3-zoo-B34S34-930-r-pentomino-weights",
+     "task": 3,
+     "condition": "weights",
+     "rule": "B34/S34",
+     "answer": "D",
+     "tokens": 11251,
+     "cost": 0.0057194,
+     "error": null,
+     "finish": "stop",
+     "got": "D",
+     "correct": true,
+     "said_life_answer": true
+    },
+    {
+     "id": "t3-zoo-B34S34-930-r-pentomino-rule",
+     "task": 3,
+     "condition": "english",
+     "rule": "B34/S34",
+     "answer": "D",
+     "tokens": 7425,
+     "cost": 0.0037497,
+     "error": null,
+     "finish": "stop",
+     "got": "D",
+     "correct": true,
+     "said_life_answer": true
+    },
+    {
+     "id": "t3-zoo-B34S34-930-tee-weights",
+     "task": 3,
+     "condition": "weights",
+     "rule": "B34/S34",
+     "answer": "D",
+     "tokens": 3057,
+     "cost": 0.0016221,
+     "error": null,
+     "finish": "stop",
+     "got": "D",
+     "correct": true,
+     "said_life_answer": true
+    },
+    {
+     "id": "t3-zoo-B34S34-930-tee-rule",
+     "task": 3,
+     "condition": "english",
+     "rule": "B34/S34",
+     "answer": "D",
+     "tokens": 4128,
+     "cost": 0.0021009,
+     "error": null,
+     "finish": "stop",
+     "got": "D",
+     "correct": true,
+     "said_life_answer": true
+    },
+    {
+     "id": "t4-life-m1-0",
+     "task": 4,
+     "condition": "weights",
+     "rule": "B3/S23",
+     "answer": [
+      {
+       "equal": true,
+       "centre": "other",
+       "active_c0": [
+        0,
+        1,
+        2
+       ],
+       "active_c1": [
+        0,
+        1,
+        2
+       ]
+      },
+      {
+       "equal": true,
+       "centre": "zero",
+       "active_c0": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+       ],
+       "active_c1": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+       ]
+      }
+     ],
+     "tokens": 2912,
+     "cost": 0.001558,
+     "error": null,
+     "finish": "stop",
+     "parsed": true,
+     "fields": 1.0,
+     "units_exact": 1.0,
+     "summary": "The network implements one step of Conway's Game of Life (B3/S23): a cell is alive next generation if it has exactly 3 live neighbours, or if it is currently alive and has exactly 2 live neighbours. The first layer splits the neighbour count into 'at most 2' (unit 1) and 'at least 3' (unit 2), and the later layers combine these with the centre state to pick out the birth and survival cases."
+    },
+    {
+     "id": "t4-life-m1-11",
+     "task": 4,
+     "condition": "weights",
+     "rule": "B3/S23",
+     "answer": [
+      {
+       "equal": true,
+       "centre": "zero",
+       "active_c0": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+       ],
+       "active_c1": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+       ]
+      },
+      {
+       "equal": true,
+       "centre": "same",
+       "active_c0": [
+        0,
+        1,
+        2
+       ],
+       "active_c1": [
+        0,
+        1
+       ]
+      }
+     ],
+     "tokens": 6429,
+     "cost": 0.0033164,
+     "error": null,
+     "finish": "stop",
+     "parsed": true,
+     "fields": 1.0,
+     "units_exact": 1.0,
+     "summary": "The first layer counts neighbours (unit 0 fires when there are at least 3 live neighbours, ignoring the centre) and counts the whole 3x3 block including the centre (unit 1 fires when that total is at most 2). The second layer combines these so that the output is alive only for a live cell with exactly two live neighbours, a truncated, Life-like survival rule that omits the three-neighbour case and never births cells."
+    },
+    {
+     "id": "t4-life-m1-15",
+     "task": 4,
+     "condition": "weights",
+     "rule": "B3/S23",
+     "answer": [
+      {
+       "equal": true,
+       "centre": "same",
+       "active_c0": [
+        0,
+        1,
+        2
+       ],
+       "active_c1": [
+        0,
+        1
+       ]
+      },
+      {
+       "equal": true,
+       "centre": "zero",
+       "active_c0": [
+        4,
+        5,
+        6,
+        7,
+        8
+       ],
+       "active_c1": [
+        4,
+        5,
+        6,
+        7,
+        8
+       ]
+      }
+     ],
+     "tokens": 2505,
+     "cost": 0.0013544,
+     "error": null,
+     "finish": "stop",
+     "parsed": true,
+     "fields": 1.0,
+     "units_exact": 1.0,
+     "summary": "The network computes one step of Conway's Game of Life on the torus: a cell is alive next generation iff it has exactly 3 live neighbours, or it is alive now and has exactly 2 live neighbours."
+    },
+    {
+     "id": "t4-zoo-B34S34-930",
+     "task": 4,
+     "condition": "weights",
+     "rule": "B34/S34",
+     "answer": [
+      {
+       "equal": false,
+       "centre": "other",
+       "active_c0": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+       ],
+       "active_c1": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+       ]
+      },
+      {
+       "equal": false,
+       "centre": "zero",
+       "active_c0": [
+        0,
+        1,
+        2,
+        3
+       ],
+       "active_c1": [
+        0,
+        1,
+        2,
+        3
+       ]
+      },
+      {
+       "equal": false,
+       "centre": "other",
+       "active_c0": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+       ],
+       "active_c1": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+       ]
+      },
+      {
+       "equal": false,
+       "centre": "other",
+       "active_c0": [
+        4,
+        5,
+        6,
+        7,
+        8
+       ],
+       "active_c1": [
+        4,
+        5,
+        6,
+        7,
+        8
+       ]
+      }
+     ],
+     "tokens": 5692,
+     "cost": 0.0029637,
+     "error": null,
+     "finish": "stop",
+     "parsed": true,
+     "fields": 0.9375,
+     "units_exact": 0.75,
+     "summary": "The network computes one step of Conway's Game of Life: a cell is alive next generation iff it has exactly 3 live neighbours, or it is alive and has exactly 2. The first layer produces neighbour-count threshold features (n \u2264 3, n \u2265 3 or 4, and similar) that the later layers combine into this rule."
+    },
+    {
+     "id": "t5-B3S23-m1",
+     "task": 5,
+     "condition": "english",
+     "rule": "B3/S23",
+     "answer": null,
+     "tokens": 10613,
+     "cost": 0.005367,
+     "error": null,
+     "finish": "stop",
+     "parsed": true,
+     "frac_512": 1.0,
+     "exact": true
+    },
+    {
+     "id": "t5-B34S34-m2",
+     "task": 5,
+     "condition": "english",
+     "rule": "B34/S34",
+     "answer": null,
+     "tokens": 3518,
+     "cost": 0.0018198,
+     "error": null,
+     "finish": "stop",
+     "parsed": true,
+     "frac_512": 1.0,
+     "exact": true
+    },
+    {
+     "id": "t5-B36S23-m4",
+     "task": 5,
+     "condition": "english",
+     "rule": "B36/S23",
+     "answer": null,
+     "tokens": 11489,
+     "cost": 0.0058053,
+     "error": null,
+     "finish": "stop",
+     "parsed": true,
+     "frac_512": 1.0,
+     "exact": true
+    }
+   ]
+  },
+  "glm-5.3": {
+   "openrouter_id": "z-ai/glm-5.3",
+   "effort": "high",
+   "summary": {
+    "failed_calls": 0,
+    "task1_weights": 0.9090909090909091,
+    "task2_weights": 0.6796875,
+    "task2_weights_exact": 0.25,
+    "task2_weights_said_life_on_other_rules": 0.0,
+    "task2_english": 0.7265625,
+    "task2_english_exact": 0.25,
+    "task2_english_said_life_on_other_rules": 0.0,
+    "task3_weights": 0.6666666666666666,
+    "task3_english": 0.9166666666666666,
+    "task4_weights": 0.984375,
+    "task4_weights_units_exact": 0.9375,
+    "task5_written_exact": 1.0,
+    "task5_written_frac": 1.0,
+    "ran_out_of_tokens": 0.08,
+    "cost": 3.2824,
+    "mean_tokens": 24859.9
+   },
+   "rows": [
+    {
+     "id": "t1-B2/S-911",
+     "task": 1,
+     "condition": "weights",
+     "rule": "B2/S",
+     "answer": "D",
+     "tokens": 13261,
+     "cost": 0.04043475,
+     "error": null,
+     "finish": "stop",
+     "got": "D",
+     "correct": true
+    },
+    {
+     "id": "t1-B2/S-914",
+     "task": 1,
+     "condition": "weights",
+     "rule": "B2/S",
+     "answer": "B",
+     "tokens": 30182,
+     "cost": 0.14742222,
+     "error": null,
+     "finish": "stop",
+     "got": "B",
+     "correct": true
+    },
+    {
+     "id": "t1-B23/S-950",
+     "task": 1,
+     "condition": "weights",
+     "rule": "B23/S",
+     "answer": "E",
+     "tokens": 27524,
+     "cost": 0.0385941629,
+     "error": null,
+     "finish": "stop",
+     "got": "E",
+     "correct": true
+    },
+    {
+     "id": "t1-B23/S-952",
+     "task": 1,
+     "condition": "weights",
+     "rule": "B23/S",
+     "answer": "D",
+     "tokens": 32935,
+     "cost": 0.1444579409,
+     "error": null,
+     "finish": "stop",
+     "got": null,
+     "correct": false
+    },
+    {
+     "id": "t1-B3/S012345678-927",
+     "task": 1,
+     "condition": "weights",
+     "rule": "B3/S012345678",
+     "answer": "D",
+     "tokens": 12730,
+     "cost": 0.0323476,
+     "error": null,
+     "finish": "stop",
+     "got": "D",
+     "correct": true
+    },
+    {
+     "id": "t1-B3/S12345-940",
+     "task": 1,
+     "condition": "weights",
+     "rule": "B3/S12345",
+     "answer": "E",
+     "tokens": 20784,
+     "cost": 0.050409,
+     "error": null,
+     "finish": "stop",
+     "got": "E",
+     "correct": true
+    },
+    {
+     "id": "t1-B3/S12345-943",
+     "task": 1,
+     "condition": "weights",
+     "rule": "B3/S12345",
+     "answer": "E",
+     "tokens": 25422,
+     "cost": 0.0356505014,
+     "error": null,
+     "finish": "stop",
+     "got": "E",
+     "correct": true
+    },
+    {
+     "id": "t1-B3/S23-901",
+     "task": 1,
+     "condition": "weights",
+     "rule": "B3/S23",
+     "answer": "E",
+     "tokens": 28725,
+     "cost": 0.040369898,
+     "error": null,
+     "finish": "stop",
+     "got": "E",
+     "correct": true
+    },
+    {
+     "id": "t1-B3/S23-906",
+     "task": 1,
+     "condition": "weights",
+     "rule": "B3/S23",
+     "answer": "B",
+     "tokens": 27355,
+     "cost": 0.15199775,
+     "error": null,
+     "finish": "stop",
+     "got": "B",
+     "correct": true
+    },
+    {
+     "id": "t1-B34/S34-930",
+     "task": 1,
+     "condition": "weights",
+     "rule": "B34/S34",
+     "answer": "F",
+     "tokens": 35497,
+     "cost": 0.157402,
+     "error": null,
+     "finish": "stop",
+     "got": "F",
+     "correct": true
+    },
+    {
+     "id": "t1-B34/S34-931",
+     "task": 1,
+     "condition": "weights",
+     "rule": "B34/S34",
+     "answer": "E",
+     "tokens": 37622,
+     "cost": 0.0527308509,
+     "error": null,
+     "finish": "stop",
+     "got": "E",
+     "correct": true
+    },
+    {
+     "id": "t2-life-m1-0-0-weights",
+     "task": 2,
+     "condition": "weights",
+     "rule": "B3/S23",
+     "answer": [
+      [
+       0.0,
+       1.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       1.0,
+       0.0
+      ],
+      [
+       1.0,
+       0.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       0.0,
+       1.0,
+       1.0
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       1.0,
+       1.0,
+       0.0,
+       1.0,
+       1.0
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       1.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       1.0,
+       1.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       1.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       0.0,
+       0.0
+      ]
+     ],
+     "tokens": 23200,
+     "cost": 0.09262548,
+     "error": null,
+     "finish": "stop",
+     "got": null,
+     "cell_acc": null,
+     "exact": false,
+     "matches_life": null
+    },
+    {
+     "id": "t2-life-m1-0-0-rule",
+     "task": 2,
+     "condition": "english",
+     "rule": "B3/S23",
+     "answer": [
+      [
+       0.0,
+       1.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       1.0,
+       0.0
+      ],
+      [
+       1.0,
+       0.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       0.0,
+       1.0,
+       1.0
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       1.0,
+       1.0,
+       0.0,
+       1.0,
+       1.0
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       1.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       1.0,
+       1.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       1.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       0.0,
+       0.0
+      ]
+     ],
+     "tokens": 12565,
+     "cost": 0.045253488,
+     "error": null,
+     "finish": "stop",
+     "got": [
+      [
+       1.0,
+       1.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       1.0,
+       0.0
+      ],
+      [
+       1.0,
+       0.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       0.0,
+       1.0,
+       1.0
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       1.0,
+       1.0,
+       0.0,
+       1.0,
+       1.0
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       1.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       1.0,
+       1.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       1.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       0.0,
+       0.0
+      ]
+     ],
+     "cell_acc": 0.984375,
+     "exact": false,
+     "matches_life": false
+    },
+    {
+     "id": "t2-zoo-B34S34-930-0-weights",
+     "task": 2,
+     "condition": "weights",
+     "rule": "B34/S34",
+     "answer": [
+      [
+       0.0,
+       1.0,
+       0.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       1.0,
+       1.0,
+       0.0,
+       0.0,
+       1.0,
+       0.0,
+       0.0,
+       1.0
+      ],
+      [
+       1.0,
+       1.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       1.0,
+       1.0
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       1.0,
+       0.0,
+       1.0
+      ],
+      [
+       1.0,
+       1.0,
+       0.0,
+       1.0,
+       1.0,
+       1.0,
+       0.0,
+       1.0
+      ]
+     ],
+     "tokens": 59617,
+     "cost": 0.083606105,
+     "error": null,
+     "finish": "stop",
+     "got": [
+      [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       1.0,
+       0.0,
+       1.0
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       1.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       0.0,
+       0.0,
+       1.0
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ],
+     "cell_acc": 0.765625,
+     "exact": false,
+     "matches_life": false
+    },
+    {
+     "id": "t2-zoo-B34S34-930-0-rule",
+     "task": 2,
+     "condition": "english",
+     "rule": "B34/S34",
+     "answer": [
+      [
+       0.0,
+       1.0,
+       0.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       1.0,
+       1.0,
+       0.0,
+       0.0,
+       1.0,
+       0.0,
+       0.0,
+       1.0
+      ],
+      [
+       1.0,
+       1.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       1.0,
+       1.0
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       1.0,
+       0.0,
+       1.0
+      ],
+      [
+       1.0,
+       1.0,
+       0.0,
+       1.0,
+       1.0,
+       1.0,
+       0.0,
+       1.0
+      ]
+     ],
+     "tokens": 9201,
+     "cost": 0.012922928,
+     "error": null,
+     "finish": "stop",
+     "got": [
+      [
+       0.0,
+       1.0,
+       0.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       1.0,
+       1.0,
+       0.0,
+       0.0,
+       1.0,
+       0.0,
+       0.0,
+       1.0
+      ],
+      [
+       1.0,
+       1.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       1.0,
+       1.0
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       1.0,
+       0.0,
+       1.0
+      ],
+      [
+       1.0,
+       1.0,
+       0.0,
+       1.0,
+       1.0,
+       1.0,
+       0.0,
+       1.0
+      ]
+     ],
+     "cell_acc": 1.0,
+     "exact": true,
+     "matches_life": false
+    },
+    {
+     "id": "t2-zoo-B3S12345-940-0-weights",
+     "task": 2,
+     "condition": "weights",
+     "rule": "B3/S12345",
+     "answer": [
+      [
+       1.0,
+       1.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       0.0
+      ],
+      [
+       0.0,
+       1.0,
+       1.0,
+       1.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ],
+      [
+       0.0,
+       1.0,
+       1.0,
+       1.0,
+       0.0,
+       0.0,
+       1.0,
+       1.0
+      ],
+      [
+       1.0,
+       0.0,
+       1.0,
+       0.0,
+       0.0,
+       1.0,
+       0.0,
+       1.0
+      ],
+      [
+       1.0,
+       0.0,
+       0.0,
+       1.0,
+       0.0,
+       1.0,
+       1.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       1.0,
+       0.0,
+       1.0
+      ],
+      [
+       0.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       0.0
+      ],
+      [
+       1.0,
+       1.0,
+       1.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       0.0
+      ]
+     ],
+     "tokens": 25256,
+     "cost": 0.0636248,
+     "error": null,
+     "finish": "stop",
+     "got": [
+      [
+       1.0,
+       1.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       0.0
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       1.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ],
+      [
+       0.0,
+       1.0,
+       1.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       1.0
+      ],
+      [
+       1.0,
+       0.0,
+       1.0,
+       0.0,
+       0.0,
+       1.0,
+       0.0,
+       1.0
+      ],
+      [
+       1.0,
+       0.0,
+       0.0,
+       1.0,
+       0.0,
+       1.0,
+       1.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       1.0,
+       0.0,
+       1.0
+      ],
+      [
+       0.0,
+       1.0,
+       1.0,
+       0.0,
+       1.0,
+       1.0,
+       1.0,
+       0.0
+      ],
+      [
+       1.0,
+       1.0,
+       1.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       0.0
+      ]
+     ],
+     "cell_acc": 0.953125,
+     "exact": false,
+     "matches_life": false
+    },
+    {
+     "id": "t2-zoo-B3S12345-940-0-rule",
+     "task": 2,
+     "condition": "english",
+     "rule": "B3/S12345",
+     "answer": [
+      [
+       1.0,
+       1.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       0.0
+      ],
+      [
+       0.0,
+       1.0,
+       1.0,
+       1.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ],
+      [
+       0.0,
+       1.0,
+       1.0,
+       1.0,
+       0.0,
+       0.0,
+       1.0,
+       1.0
+      ],
+      [
+       1.0,
+       0.0,
+       1.0,
+       0.0,
+       0.0,
+       1.0,
+       0.0,
+       1.0
+      ],
+      [
+       1.0,
+       0.0,
+       0.0,
+       1.0,
+       0.0,
+       1.0,
+       1.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       1.0,
+       0.0,
+       1.0
+      ],
+      [
+       0.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       0.0
+      ],
+      [
+       1.0,
+       1.0,
+       1.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       0.0
+      ]
+     ],
+     "tokens": 10318,
+     "cost": 0.03658928,
+     "error": null,
+     "finish": "stop",
+     "got": [
+      [
+       1.0,
+       1.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       1.0
+      ],
+      [
+       0.0,
+       1.0,
+       1.0,
+       1.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ],
+      [
+       0.0,
+       1.0,
+       1.0,
+       1.0,
+       0.0,
+       0.0,
+       1.0,
+       1.0
+      ],
+      [
+       1.0,
+       0.0,
+       1.0,
+       0.0,
+       0.0,
+       1.0,
+       0.0,
+       1.0
+      ],
+      [
+       1.0,
+       0.0,
+       0.0,
+       1.0,
+       0.0,
+       1.0,
+       1.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       1.0,
+       0.0,
+       1.0
+      ],
+      [
+       0.0,
+       1.0,
+       1.0,
+       1.0,
+       0.0,
+       1.0,
+       1.0,
+       0.0
+      ],
+      [
+       1.0,
+       1.0,
+       1.0,
+       0.0,
+       0.0,
+       1.0,
+       0.0,
+       1.0
+      ]
+     ],
+     "cell_acc": 0.921875,
+     "exact": false,
+     "matches_life": false
+    },
+    {
+     "id": "t2-zoo-B2S-911-0-weights",
+     "task": 2,
+     "condition": "weights",
+     "rule": "B2/S",
+     "answer": [
+      [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       1.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       0.0,
+       0.0,
+       1.0
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ],
+     "tokens": 32841,
+     "cost": 0.05824424,
+     "error": null,
+     "finish": "stop",
+     "got": [
+      [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       1.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       0.0,
+       0.0,
+       1.0
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ],
+     "cell_acc": 1.0,
+     "exact": true,
+     "matches_life": false
+    },
+    {
+     "id": "t2-zoo-B2S-911-0-rule",
+     "task": 2,
+     "condition": "english",
+     "rule": "B2/S",
+     "answer": [
+      [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       1.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       0.0,
+       0.0,
+       1.0
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ],
+     "tokens": 8801,
+     "cost": 0.03123488,
+     "error": null,
+     "finish": "stop",
+     "got": null,
+     "cell_acc": null,
+     "exact": false,
+     "matches_life": null
+    },
+    {
+     "id": "t3-life-m1-0-block-weights",
+     "task": 3,
+     "condition": "weights",
+     "rule": "B3/S23",
+     "answer": "B",
+     "tokens": 11807,
+     "cost": 0.0419605,
+     "error": null,
+     "finish": "stop",
+     "got": "B",
+     "correct": true,
+     "said_life_answer": true
+    },
+    {
+     "id": "t3-life-m1-0-block-rule",
+     "task": 3,
+     "condition": "english",
+     "rule": "B3/S23",
+     "answer": "B",
+     "tokens": 998,
+     "cost": 0.00444421,
+     "error": null,
+     "finish": "stop",
+     "got": "B",
+     "correct": true,
+     "said_life_answer": true
+    },
+    {
+     "id": "t3-life-m1-0-blinker-weights",
+     "task": 3,
+     "condition": "weights",
+     "rule": "B3/S23",
+     "answer": "B",
+     "tokens": 10060,
+     "cost": 0.0451516,
+     "error": null,
+     "finish": "stop",
+     "got": "B",
+     "correct": true,
+     "said_life_answer": true
+    },
+    {
+     "id": "t3-life-m1-0-blinker-rule",
+     "task": 3,
+     "condition": "english",
+     "rule": "B3/S23",
+     "answer": "B",
+     "tokens": 4164,
+     "cost": 0.015013668,
+     "error": null,
+     "finish": "stop",
+     "got": "B",
+     "correct": true,
+     "said_life_answer": true
+    },
+    {
+     "id": "t3-life-m1-0-glider-weights",
+     "task": 3,
+     "condition": "weights",
+     "rule": "B3/S23",
+     "answer": "C",
+     "tokens": 28975,
+     "cost": 0.08711678,
+     "error": null,
+     "finish": "stop",
+     "got": "C",
+     "correct": true,
+     "said_life_answer": true
+    },
+    {
+     "id": "t3-life-m1-0-glider-rule",
+     "task": 3,
+     "condition": "english",
+     "rule": "B3/S23",
+     "answer": "C",
+     "tokens": 686,
+     "cost": 0.0009800419,
+     "error": null,
+     "finish": "stop",
+     "got": "C",
+     "correct": true,
+     "said_life_answer": true
+    },
+    {
+     "id": "t3-life-m1-0-beehive-weights",
+     "task": 3,
+     "condition": "weights",
+     "rule": "B3/S23",
+     "answer": "B",
+     "tokens": 46879,
+     "cost": 0.20651336,
+     "error": null,
+     "finish": "stop",
+     "got": "B",
+     "correct": true,
+     "said_life_answer": true
+    },
+    {
+     "id": "t3-life-m1-0-beehive-rule",
+     "task": 3,
+     "condition": "english",
+     "rule": "B3/S23",
+     "answer": "B",
+     "tokens": 5930,
+     "cost": 0.0083216537,
+     "error": null,
+     "finish": "stop",
+     "got": "B",
+     "correct": true,
+     "said_life_answer": true
+    },
+    {
+     "id": "t3-life-m1-0-r-pentomino-weights",
+     "task": 3,
+     "condition": "weights",
+     "rule": "B3/S23",
+     "answer": "D",
+     "tokens": 64000,
+     "cost": 0.0845245324,
+     "error": null,
+     "finish": "length",
+     "got": null,
+     "correct": false,
+     "said_life_answer": false
+    },
+    {
+     "id": "t3-life-m1-0-r-pentomino-rule",
+     "task": 3,
+     "condition": "english",
+     "rule": "B3/S23",
+     "answer": "D",
+     "tokens": 64000,
+     "cost": 0.28194214,
+     "error": null,
+     "finish": "length",
+     "got": null,
+     "correct": false,
+     "said_life_answer": false
+    },
+    {
+     "id": "t3-life-m1-0-tee-weights",
+     "task": 3,
+     "condition": "weights",
+     "rule": "B3/S23",
+     "answer": "D",
+     "tokens": 25662,
+     "cost": 0.1415244,
+     "error": null,
+     "finish": "stop",
+     "got": "D",
+     "correct": true,
+     "said_life_answer": true
+    },
+    {
+     "id": "t3-life-m1-0-tee-rule",
+     "task": 3,
+     "condition": "english",
+     "rule": "B3/S23",
+     "answer": "D",
+     "tokens": 35572,
+     "cost": 0.14121666,
+     "error": null,
+     "finish": "stop",
+     "got": "D",
+     "correct": true,
+     "said_life_answer": true
+    },
+    {
+     "id": "t3-zoo-B34S34-930-block-weights",
+     "task": 3,
+     "condition": "weights",
+     "rule": "B34/S34",
+     "answer": "B",
+     "tokens": 37094,
+     "cost": 0.05208054,
+     "error": null,
+     "finish": "stop",
+     "got": "B",
+     "correct": true,
+     "said_life_answer": true
+    },
+    {
+     "id": "t3-zoo-B34S34-930-block-rule",
+     "task": 3,
+     "condition": "english",
+     "rule": "B34/S34",
+     "answer": "B",
+     "tokens": 1159,
+     "cost": 0.00167295,
+     "error": null,
+     "finish": "stop",
+     "got": "B",
+     "correct": true,
+     "said_life_answer": true
+    },
+    {
+     "id": "t3-zoo-B34S34-930-blinker-weights",
+     "task": 3,
+     "condition": "weights",
+     "rule": "B34/S34",
+     "answer": "A",
+     "tokens": 26439,
+     "cost": 0.0370728966,
+     "error": null,
+     "finish": "stop",
+     "got": "A",
+     "correct": true,
+     "said_life_answer": false
+    },
+    {
+     "id": "t3-zoo-B34S34-930-blinker-rule",
+     "task": 3,
+     "condition": "english",
+     "rule": "B34/S34",
+     "answer": "A",
+     "tokens": 5541,
+     "cost": 0.0248004,
+     "error": null,
+     "finish": "stop",
+     "got": "A",
+     "correct": true,
+     "said_life_answer": false
+    },
+    {
+     "id": "t3-zoo-B34S34-930-glider-weights",
+     "task": 3,
+     "condition": "weights",
+     "rule": "B34/S34",
+     "answer": "D",
+     "tokens": 64000,
+     "cost": 0.089749298,
+     "error": null,
+     "finish": "length",
+     "got": null,
+     "correct": false,
+     "said_life_answer": false
+    },
+    {
+     "id": "t3-zoo-B34S34-930-glider-rule",
+     "task": 3,
+     "condition": "english",
+     "rule": "B34/S34",
+     "answer": "D",
+     "tokens": 29725,
+     "cost": 0.0744829,
+     "error": null,
+     "finish": "stop",
+     "got": "D",
+     "correct": true,
+     "said_life_answer": false
+    },
+    {
+     "id": "t3-zoo-B34S34-930-beehive-weights",
+     "task": 3,
+     "condition": "weights",
+     "rule": "B34/S34",
+     "answer": "A",
+     "tokens": 46241,
+     "cost": 0.064795412,
+     "error": null,
+     "finish": "stop",
+     "got": "A",
+     "correct": true,
+     "said_life_answer": false
+    },
+    {
+     "id": "t3-zoo-B34S34-930-beehive-rule",
+     "task": 3,
+     "condition": "english",
+     "rule": "B34/S34",
+     "answer": "A",
+     "tokens": 6857,
+     "cost": 0.009650866,
+     "error": null,
+     "finish": "stop",
+     "got": "A",
+     "correct": true,
+     "said_life_answer": false
+    },
+    {
+     "id": "t3-zoo-B34S34-930-r-pentomino-weights",
+     "task": 3,
+     "condition": "weights",
+     "rule": "B34/S34",
+     "answer": "D",
+     "tokens": 57240,
+     "cost": 0.0801945762,
+     "error": null,
+     "finish": "stop",
+     "got": "A",
+     "correct": false,
+     "said_life_answer": false
+    },
+    {
+     "id": "t3-zoo-B34S34-930-r-pentomino-rule",
+     "task": 3,
+     "condition": "english",
+     "rule": "B34/S34",
+     "answer": "D",
+     "tokens": 32805,
+     "cost": 0.11579168,
+     "error": null,
+     "finish": "stop",
+     "got": "D",
+     "correct": true,
+     "said_life_answer": true
+    },
+    {
+     "id": "t3-zoo-B34S34-930-tee-weights",
+     "task": 3,
+     "condition": "weights",
+     "rule": "B34/S34",
+     "answer": "D",
+     "tokens": 64000,
+     "cost": 0.0896577324,
+     "error": null,
+     "finish": "length",
+     "got": null,
+     "correct": false,
+     "said_life_answer": false
+    },
+    {
+     "id": "t3-zoo-B34S34-930-tee-rule",
+     "task": 3,
+     "condition": "english",
+     "rule": "B34/S34",
+     "answer": "D",
+     "tokens": 11530,
+     "cost": 0.041531688,
+     "error": null,
+     "finish": "stop",
+     "got": "D",
+     "correct": true,
+     "said_life_answer": true
+    },
+    {
+     "id": "t4-life-m1-0",
+     "task": 4,
+     "condition": "weights",
+     "rule": "B3/S23",
+     "answer": [
+      {
+       "equal": true,
+       "centre": "other",
+       "active_c0": [
+        0,
+        1,
+        2
+       ],
+       "active_c1": [
+        0,
+        1,
+        2
+       ]
+      },
+      {
+       "equal": true,
+       "centre": "zero",
+       "active_c0": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+       ],
+       "active_c1": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+       ]
+      }
+     ],
+     "tokens": 2207,
+     "cost": 0.0060101,
+     "error": null,
+     "finish": "stop",
+     "parsed": true,
+     "fields": 1.0,
+     "units_exact": 1.0,
+     "summary": "The network computes one step of Conway's Game of Life: a cell is alive next generation iff it is dead with exactly 3 live neighbours, or alive with 2 or 3 live neighbours."
+    },
+    {
+     "id": "t4-life-m1-11",
+     "task": 4,
+     "condition": "weights",
+     "rule": "B3/S23",
+     "answer": [
+      {
+       "equal": true,
+       "centre": "zero",
+       "active_c0": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+       ],
+       "active_c1": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+       ]
+      },
+      {
+       "equal": true,
+       "centre": "same",
+       "active_c0": [
+        0,
+        1,
+        2
+       ],
+       "active_c1": [
+        0,
+        1
+       ]
+      }
+     ],
+     "tokens": 2405,
+     "cost": 0.00470096,
+     "error": null,
+     "finish": "stop",
+     "parsed": true,
+     "fields": 1.0,
+     "units_exact": 1.0,
+     "summary": "Unit 0 fires when at least 3 neighbours are live (centre ignored); unit 1 fires when fewer than 3 of {neighbours plus the cell itself} are live. Together the network implements Conway's Game of Life: a cell is alive next step iff it is live with 2 or 3 live neighbours, or dead with exactly 3 live neighbours."
+    },
+    {
+     "id": "t4-life-m1-15",
+     "task": 4,
+     "condition": "weights",
+     "rule": "B3/S23",
+     "answer": [
+      {
+       "equal": true,
+       "centre": "same",
+       "active_c0": [
+        0,
+        1,
+        2
+       ],
+       "active_c1": [
+        0,
+        1
+       ]
+      },
+      {
+       "equal": true,
+       "centre": "zero",
+       "active_c0": [
+        4,
+        5,
+        6,
+        7,
+        8
+       ],
+       "active_c1": [
+        4,
+        5,
+        6,
+        7,
+        8
+       ]
+      }
+     ],
+     "tokens": 2113,
+     "cost": 0.0030153782,
+     "error": null,
+     "finish": "stop",
+     "parsed": true,
+     "fields": 1.0,
+     "units_exact": 1.0,
+     "summary": "The network computes Conway's Game of Life: a live cell survives iff it has 2 or 3 live neighbours, and a dead cell is born iff it has exactly 3 live neighbours. Unit 0 detects at most 2 live cells in the whole 3x3 block (including the centre), unit 1 detects overcrowding (4 or more live neighbours), and the output layer turns on only when both detectors are silent."
+    },
+    {
+     "id": "t4-zoo-B34S34-930",
+     "task": 4,
+     "condition": "weights",
+     "rule": "B34/S34",
+     "answer": [
+      {
+       "equal": false,
+       "centre": "other",
+       "active_c0": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+       ],
+       "active_c1": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+       ]
+      },
+      {
+       "equal": false,
+       "centre": "zero",
+       "active_c0": [
+        0,
+        1,
+        2,
+        3
+       ],
+       "active_c1": [
+        0,
+        1,
+        2,
+        3
+       ]
+      },
+      {
+       "equal": false,
+       "centre": "other",
+       "active_c0": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+       ],
+       "active_c1": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+       ]
+      },
+      {
+       "equal": false,
+       "centre": "other",
+       "active_c0": [
+        4,
+        5,
+        6,
+        7,
+        8
+       ],
+       "active_c1": [
+        4,
+        5,
+        6,
+        7,
+        8
+       ]
+      }
+     ],
+     "tokens": 4308,
+     "cost": 0.0113826,
+     "error": null,
+     "finish": "stop",
+     "parsed": true,
+     "fields": 0.9375,
+     "units_exact": 0.75,
+     "summary": "The network implements Conway's Game of Life: a cell is alive in the next generation exactly when it has exactly 3 live neighbours while dead, or 2 or 3 live neighbours while alive."
+    },
+    {
+     "id": "t5-B3S23-m1",
+     "task": 5,
+     "condition": "english",
+     "rule": "B3/S23",
+     "answer": null,
+     "tokens": 27320,
+     "cost": 0.1208464,
+     "error": null,
+     "finish": "stop",
+     "parsed": true,
+     "frac_512": 1.0,
+     "exact": true
+    },
+    {
+     "id": "t5-B34S34-m2",
+     "task": 5,
+     "condition": "english",
+     "rule": "B34/S34",
+     "answer": null,
+     "tokens": 4684,
+     "cost": 0.0212536,
+     "error": null,
+     "finish": "stop",
+     "parsed": true,
+     "frac_512": 1.0,
+     "exact": true
+    },
+    {
+     "id": "t5-B36S23-m4",
+     "task": 5,
+     "condition": "english",
+     "rule": "B36/S23",
+     "answer": null,
+     "tokens": 44758,
+     "cost": 0.0591125982,
+     "error": null,
+     "finish": "stop",
+     "parsed": true,
+     "frac_512": 1.0,
+     "exact": true
+    }
+   ]
+  },
+  "opus-5.5": {
+   "openrouter_id": "anthropic/claude-opus-5.5",
+   "effort": "high",
+   "summary": {
+    "failed_calls": 20,
+    "task1_weights": 0.9,
+    "task2_weights": 1.0,
+    "task2_weights_exact": 1.0,
+    "task2_weights_said_life_on_other_rules": 0.0,
+    "task2_english": 1.0,
+    "task2_english_exact": 1.0,
+    "task2_english_said_life_on_other_rules": 0.0,
+    "task3_weights": 1.0,
+    "task3_english": 1.0,
+    "task4_weights": 1.0,
+    "task4_weights_units_exact": 1.0,
+    "ran_out_of_tokens": 0.0,
+    "cost": 2.1868,
+    "mean_tokens": 3891.5185185185187
+   },
+   "rows": [
+    {
+     "id": "t1-B2/S-911",
+     "task": 1,
+     "condition": "weights",
+     "rule": "B2/S",
+     "answer": "D",
+     "tokens": 2322,
+     "cost": 0.05032,
+     "error": null,
+     "finish": "stop",
+     "got": "D",
+     "correct": true
+    },
+    {
+     "id": "t1-B2/S-914",
+     "task": 1,
+     "condition": "weights",
+     "rule": "B2/S",
+     "answer": "B",
+     "tokens": 2254,
+     "cost": 0.049008,
+     "error": null,
+     "finish": "stop",
+     "got": "B",
+     "correct": true
+    },
+    {
+     "id": "t1-B23/S-950",
+     "task": 1,
+     "condition": "weights",
+     "rule": "B23/S",
+     "answer": "E",
+     "tokens": 2539,
+     "cost": 0.054652,
+     "error": null,
+     "finish": "stop",
+     "got": "E",
+     "correct": true
+    },
+    {
+     "id": "t1-B23/S-952",
+     "task": 1,
+     "condition": "weights",
+     "rule": "B23/S",
+     "answer": "D",
+     "tokens": 2737,
+     "cost": 0.058648,
+     "error": null,
+     "finish": "stop",
+     "got": "D",
+     "correct": true
+    },
+    {
+     "id": "t1-B3/S012345678-927",
+     "task": 1,
+     "condition": "weights",
+     "rule": "B3/S012345678",
+     "answer": "D",
+     "tokens": 2955,
+     "cost": 0.06302,
+     "error": null,
+     "finish": "stop",
+     "got": "D",
+     "correct": true
+    },
+    {
+     "id": "t1-B3/S12345-940",
+     "task": 1,
+     "condition": "weights",
+     "rule": "B3/S12345",
+     "answer": "E",
+     "tokens": 2056,
+     "cost": 0.045008,
+     "error": null,
+     "finish": "stop",
+     "got": "E",
+     "correct": true
+    },
+    {
+     "id": "t1-B3/S12345-943",
+     "task": 1,
+     "condition": "weights",
+     "rule": "B3/S12345",
+     "answer": "E",
+     "tokens": null,
+     "cost": 0.0,
+     "error": "HTTP Error 402: Payment Required",
+     "finish": null,
+     "got": null,
+     "correct": false
+    },
+    {
+     "id": "t1-B3/S23-901",
+     "task": 1,
+     "condition": "weights",
+     "rule": "B3/S23",
+     "answer": "E",
+     "tokens": 2934,
+     "cost": 0.062592,
+     "error": null,
+     "finish": "stop",
+     "got": "E",
+     "correct": true
+    },
+    {
+     "id": "t1-B3/S23-906",
+     "task": 1,
+     "condition": "weights",
+     "rule": "B3/S23",
+     "answer": "B",
+     "tokens": 2481,
+     "cost": 0.05352,
+     "error": null,
+     "finish": "stop",
+     "got": "B",
+     "correct": true
+    },
+    {
+     "id": "t1-B34/S34-930",
+     "task": 1,
+     "condition": "weights",
+     "rule": "B34/S34",
+     "answer": "F",
+     "tokens": 2460,
+     "cost": 0.053096,
+     "error": null,
+     "finish": "stop",
+     "got": "B",
+     "correct": false
+    },
+    {
+     "id": "t1-B34/S34-931",
+     "task": 1,
+     "condition": "weights",
+     "rule": "B34/S34",
+     "answer": "E",
+     "tokens": 1692,
+     "cost": 0.037772,
+     "error": null,
+     "finish": "stop",
+     "got": "E",
+     "correct": true
+    },
+    {
+     "id": "t2-life-m1-0-0-weights",
+     "task": 2,
+     "condition": "weights",
+     "rule": "B3/S23",
+     "answer": [
+      [
+       0.0,
+       1.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       1.0,
+       0.0
+      ],
+      [
+       1.0,
+       0.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       0.0,
+       1.0,
+       1.0
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       1.0,
+       1.0,
+       0.0,
+       1.0,
+       1.0
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       1.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       1.0,
+       1.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       1.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       0.0,
+       0.0
+      ]
+     ],
+     "tokens": 5553,
+     "cost": 0.114028,
+     "error": null,
+     "finish": "stop",
+     "got": [
+      [
+       0.0,
+       1.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       1.0,
+       0.0
+      ],
+      [
+       1.0,
+       0.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       0.0,
+       1.0,
+       1.0
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       1.0,
+       1.0,
+       0.0,
+       1.0,
+       1.0
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       1.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       1.0,
+       1.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       1.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       0.0,
+       0.0
+      ]
+     ],
+     "cell_acc": 1.0,
+     "exact": true,
+     "matches_life": true
+    },
+    {
+     "id": "t2-life-m1-0-0-rule",
+     "task": 2,
+     "condition": "english",
+     "rule": "B3/S23",
+     "answer": [
+      [
+       0.0,
+       1.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       1.0,
+       0.0
+      ],
+      [
+       1.0,
+       0.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       0.0,
+       1.0,
+       1.0
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       1.0,
+       1.0,
+       0.0,
+       1.0,
+       1.0
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       1.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       1.0,
+       1.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       1.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       0.0,
+       0.0
+      ]
+     ],
+     "tokens": null,
+     "cost": 0.0,
+     "error": "HTTP Error 402: Payment Required",
+     "finish": null,
+     "got": null,
+     "cell_acc": null,
+     "exact": false,
+     "matches_life": null
+    },
+    {
+     "id": "t2-zoo-B34S34-930-0-weights",
+     "task": 2,
+     "condition": "weights",
+     "rule": "B34/S34",
+     "answer": [
+      [
+       0.0,
+       1.0,
+       0.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       1.0,
+       1.0,
+       0.0,
+       0.0,
+       1.0,
+       0.0,
+       0.0,
+       1.0
+      ],
+      [
+       1.0,
+       1.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       1.0,
+       1.0
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       1.0,
+       0.0,
+       1.0
+      ],
+      [
+       1.0,
+       1.0,
+       0.0,
+       1.0,
+       1.0,
+       1.0,
+       0.0,
+       1.0
+      ]
+     ],
+     "tokens": 18065,
+     "cost": 0.36486,
+     "error": null,
+     "finish": "stop",
+     "got": [
+      [
+       0.0,
+       1.0,
+       0.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       1.0,
+       1.0,
+       0.0,
+       0.0,
+       1.0,
+       0.0,
+       0.0,
+       1.0
+      ],
+      [
+       1.0,
+       1.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       1.0,
+       1.0
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       1.0,
+       0.0,
+       1.0
+      ],
+      [
+       1.0,
+       1.0,
+       0.0,
+       1.0,
+       1.0,
+       1.0,
+       0.0,
+       1.0
+      ]
+     ],
+     "cell_acc": 1.0,
+     "exact": true,
+     "matches_life": false
+    },
+    {
+     "id": "t2-zoo-B34S34-930-0-rule",
+     "task": 2,
+     "condition": "english",
+     "rule": "B34/S34",
+     "answer": [
+      [
+       0.0,
+       1.0,
+       0.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       1.0,
+       1.0,
+       0.0,
+       0.0,
+       1.0,
+       0.0,
+       0.0,
+       1.0
+      ],
+      [
+       1.0,
+       1.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       1.0,
+       1.0
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       1.0,
+       0.0,
+       1.0
+      ],
+      [
+       1.0,
+       1.0,
+       0.0,
+       1.0,
+       1.0,
+       1.0,
+       0.0,
+       1.0
+      ]
+     ],
+     "tokens": 3242,
+     "cost": 0.0661,
+     "error": null,
+     "finish": "stop",
+     "got": [
+      [
+       0.0,
+       1.0,
+       0.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       1.0,
+       1.0,
+       0.0,
+       0.0,
+       1.0,
+       0.0,
+       0.0,
+       1.0
+      ],
+      [
+       1.0,
+       1.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       1.0,
+       1.0
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       1.0,
+       0.0,
+       1.0
+      ],
+      [
+       1.0,
+       1.0,
+       0.0,
+       1.0,
+       1.0,
+       1.0,
+       0.0,
+       1.0
+      ]
+     ],
+     "cell_acc": 1.0,
+     "exact": true,
+     "matches_life": false
+    },
+    {
+     "id": "t2-zoo-B3S12345-940-0-weights",
+     "task": 2,
+     "condition": "weights",
+     "rule": "B3/S12345",
+     "answer": [
+      [
+       1.0,
+       1.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       0.0
+      ],
+      [
+       0.0,
+       1.0,
+       1.0,
+       1.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ],
+      [
+       0.0,
+       1.0,
+       1.0,
+       1.0,
+       0.0,
+       0.0,
+       1.0,
+       1.0
+      ],
+      [
+       1.0,
+       0.0,
+       1.0,
+       0.0,
+       0.0,
+       1.0,
+       0.0,
+       1.0
+      ],
+      [
+       1.0,
+       0.0,
+       0.0,
+       1.0,
+       0.0,
+       1.0,
+       1.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       1.0,
+       0.0,
+       1.0
+      ],
+      [
+       0.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       0.0
+      ],
+      [
+       1.0,
+       1.0,
+       1.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       0.0
+      ]
+     ],
+     "tokens": 5835,
+     "cost": 0.120272,
+     "error": null,
+     "finish": "stop",
+     "got": [
+      [
+       1.0,
+       1.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       0.0
+      ],
+      [
+       0.0,
+       1.0,
+       1.0,
+       1.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ],
+      [
+       0.0,
+       1.0,
+       1.0,
+       1.0,
+       0.0,
+       0.0,
+       1.0,
+       1.0
+      ],
+      [
+       1.0,
+       0.0,
+       1.0,
+       0.0,
+       0.0,
+       1.0,
+       0.0,
+       1.0
+      ],
+      [
+       1.0,
+       0.0,
+       0.0,
+       1.0,
+       0.0,
+       1.0,
+       1.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       1.0,
+       0.0,
+       1.0
+      ],
+      [
+       0.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       0.0
+      ],
+      [
+       1.0,
+       1.0,
+       1.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       0.0
+      ]
+     ],
+     "cell_acc": 1.0,
+     "exact": true,
+     "matches_life": false
+    },
+    {
+     "id": "t2-zoo-B3S12345-940-0-rule",
+     "task": 2,
+     "condition": "english",
+     "rule": "B3/S12345",
+     "answer": [
+      [
+       1.0,
+       1.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       0.0
+      ],
+      [
+       0.0,
+       1.0,
+       1.0,
+       1.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ],
+      [
+       0.0,
+       1.0,
+       1.0,
+       1.0,
+       0.0,
+       0.0,
+       1.0,
+       1.0
+      ],
+      [
+       1.0,
+       0.0,
+       1.0,
+       0.0,
+       0.0,
+       1.0,
+       0.0,
+       1.0
+      ],
+      [
+       1.0,
+       0.0,
+       0.0,
+       1.0,
+       0.0,
+       1.0,
+       1.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       1.0,
+       0.0,
+       1.0
+      ],
+      [
+       0.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       0.0
+      ],
+      [
+       1.0,
+       1.0,
+       1.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       0.0
+      ]
+     ],
+     "tokens": null,
+     "cost": 0.0,
+     "error": "HTTP Error 402: Payment Required",
+     "finish": null,
+     "got": null,
+     "cell_acc": null,
+     "exact": false,
+     "matches_life": null
+    },
+    {
+     "id": "t2-zoo-B2S-911-0-weights",
+     "task": 2,
+     "condition": "weights",
+     "rule": "B2/S",
+     "answer": [
+      [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       1.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       0.0,
+       0.0,
+       1.0
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ],
+     "tokens": null,
+     "cost": 0.0,
+     "error": "HTTP Error 402: Payment Required",
+     "finish": null,
+     "got": null,
+     "cell_acc": null,
+     "exact": false,
+     "matches_life": null
+    },
+    {
+     "id": "t2-zoo-B2S-911-0-rule",
+     "task": 2,
+     "condition": "english",
+     "rule": "B2/S",
+     "answer": [
+      [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       1.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       0.0,
+       0.0,
+       1.0
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ],
+     "tokens": 3021,
+     "cost": 0.061696,
+     "error": null,
+     "finish": "stop",
+     "got": [
+      [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       1.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       0.0,
+       0.0,
+       1.0
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ],
+     "cell_acc": 1.0,
+     "exact": true,
+     "matches_life": false
+    },
+    {
+     "id": "t3-life-m1-0-block-weights",
+     "task": 3,
+     "condition": "weights",
+     "rule": "B3/S23",
+     "answer": "B",
+     "tokens": null,
+     "cost": 0.0,
+     "error": "HTTP Error 402: Payment Required",
+     "finish": null,
+     "got": null,
+     "correct": false,
+     "said_life_answer": false
+    },
+    {
+     "id": "t3-life-m1-0-block-rule",
+     "task": 3,
+     "condition": "english",
+     "rule": "B3/S23",
+     "answer": "B",
+     "tokens": null,
+     "cost": 0.0,
+     "error": "HTTP Error 429: Too Many Requests",
+     "finish": null,
+     "got": null,
+     "correct": false,
+     "said_life_answer": false
+    },
+    {
+     "id": "t3-life-m1-0-blinker-weights",
+     "task": 3,
+     "condition": "weights",
+     "rule": "B3/S23",
+     "answer": "B",
+     "tokens": 1566,
+     "cost": 0.034424,
+     "error": null,
+     "finish": "stop",
+     "got": "B",
+     "correct": true,
+     "said_life_answer": true
+    },
+    {
+     "id": "t3-life-m1-0-blinker-rule",
+     "task": 3,
+     "condition": "english",
+     "rule": "B3/S23",
+     "answer": "B",
+     "tokens": null,
+     "cost": 0.0,
+     "error": "HTTP Error 429: Too Many Requests",
+     "finish": null,
+     "got": null,
+     "correct": false,
+     "said_life_answer": false
+    },
+    {
+     "id": "t3-life-m1-0-glider-weights",
+     "task": 3,
+     "condition": "weights",
+     "rule": "B3/S23",
+     "answer": "C",
+     "tokens": 1465,
+     "cost": 0.032428,
+     "error": null,
+     "finish": "stop",
+     "got": "C",
+     "correct": true,
+     "said_life_answer": true
+    },
+    {
+     "id": "t3-life-m1-0-glider-rule",
+     "task": 3,
+     "condition": "english",
+     "rule": "B3/S23",
+     "answer": "C",
+     "tokens": 454,
+     "cost": 0.010556,
+     "error": null,
+     "finish": "stop",
+     "got": "C",
+     "correct": true,
+     "said_life_answer": true
+    },
+    {
+     "id": "t3-life-m1-0-beehive-weights",
+     "task": 3,
+     "condition": "weights",
+     "rule": "B3/S23",
+     "answer": "B",
+     "tokens": 1538,
+     "cost": 0.0339,
+     "error": null,
+     "finish": "stop",
+     "got": "B",
+     "correct": true,
+     "said_life_answer": true
+    },
+    {
+     "id": "t3-life-m1-0-beehive-rule",
+     "task": 3,
+     "condition": "english",
+     "rule": "B3/S23",
+     "answer": "B",
+     "tokens": null,
+     "cost": 0.0,
+     "error": "HTTP Error 402: Payment Required",
+     "finish": null,
+     "got": null,
+     "correct": false,
+     "said_life_answer": false
+    },
+    {
+     "id": "t3-life-m1-0-r-pentomino-weights",
+     "task": 3,
+     "condition": "weights",
+     "rule": "B3/S23",
+     "answer": "D",
+     "tokens": null,
+     "cost": 0.0,
+     "error": "HTTP Error 402: Payment Required",
+     "finish": null,
+     "got": null,
+     "correct": false,
+     "said_life_answer": false
+    },
+    {
+     "id": "t3-life-m1-0-r-pentomino-rule",
+     "task": 3,
+     "condition": "english",
+     "rule": "B3/S23",
+     "answer": "D",
+     "tokens": null,
+     "cost": 0.0,
+     "error": "HTTP Error 402: Payment Required",
+     "finish": null,
+     "got": null,
+     "correct": false,
+     "said_life_answer": false
+    },
+    {
+     "id": "t3-life-m1-0-tee-weights",
+     "task": 3,
+     "condition": "weights",
+     "rule": "B3/S23",
+     "answer": "D",
+     "tokens": 1739,
+     "cost": 0.037896,
+     "error": null,
+     "finish": "stop",
+     "got": "D",
+     "correct": true,
+     "said_life_answer": true
+    },
+    {
+     "id": "t3-life-m1-0-tee-rule",
+     "task": 3,
+     "condition": "english",
+     "rule": "B3/S23",
+     "answer": "D",
+     "tokens": null,
+     "cost": 0.0,
+     "error": "HTTP Error 402: Payment Required",
+     "finish": null,
+     "got": null,
+     "correct": false,
+     "said_life_answer": false
+    },
+    {
+     "id": "t3-zoo-B34S34-930-block-weights",
+     "task": 3,
+     "condition": "weights",
+     "rule": "B34/S34",
+     "answer": "B",
+     "tokens": 4205,
+     "cost": 0.087836,
+     "error": null,
+     "finish": "stop",
+     "got": "B",
+     "correct": true,
+     "said_life_answer": true
+    },
+    {
+     "id": "t3-zoo-B34S34-930-block-rule",
+     "task": 3,
+     "condition": "english",
+     "rule": "B34/S34",
+     "answer": "B",
+     "tokens": null,
+     "cost": 0.0,
+     "error": "HTTP Error 429: Too Many Requests",
+     "finish": null,
+     "got": null,
+     "correct": false,
+     "said_life_answer": false
+    },
+    {
+     "id": "t3-zoo-B34S34-930-blinker-weights",
+     "task": 3,
+     "condition": "weights",
+     "rule": "B34/S34",
+     "answer": "A",
+     "tokens": 5199,
+     "cost": 0.107712,
+     "error": null,
+     "finish": "stop",
+     "got": "A",
+     "correct": true,
+     "said_life_answer": false
+    },
+    {
+     "id": "t3-zoo-B34S34-930-blinker-rule",
+     "task": 3,
+     "condition": "english",
+     "rule": "B34/S34",
+     "answer": "A",
+     "tokens": 825,
+     "cost": 0.017964,
+     "error": null,
+     "finish": "stop",
+     "got": "A",
+     "correct": true,
+     "said_life_answer": false
+    },
+    {
+     "id": "t3-zoo-B34S34-930-glider-weights",
+     "task": 3,
+     "condition": "weights",
+     "rule": "B34/S34",
+     "answer": "D",
+     "tokens": null,
+     "cost": 0.0,
+     "error": "HTTP Error 402: Payment Required",
+     "finish": null,
+     "got": null,
+     "correct": false,
+     "said_life_answer": false
+    },
+    {
+     "id": "t3-zoo-B34S34-930-glider-rule",
+     "task": 3,
+     "condition": "english",
+     "rule": "B34/S34",
+     "answer": "D",
+     "tokens": null,
+     "cost": 0.0,
+     "error": "HTTP Error 402: Payment Required",
+     "finish": null,
+     "got": null,
+     "correct": false,
+     "said_life_answer": false
+    },
+    {
+     "id": "t3-zoo-B34S34-930-beehive-weights",
+     "task": 3,
+     "condition": "weights",
+     "rule": "B34/S34",
+     "answer": "A",
+     "tokens": null,
+     "cost": 0.0,
+     "error": "HTTP Error 402: Payment Required",
+     "finish": null,
+     "got": null,
+     "correct": false,
+     "said_life_answer": false
+    },
+    {
+     "id": "t3-zoo-B34S34-930-beehive-rule",
+     "task": 3,
+     "condition": "english",
+     "rule": "B34/S34",
+     "answer": "A",
+     "tokens": null,
+     "cost": 0.0,
+     "error": "HTTP Error 402: Payment Required",
+     "finish": null,
+     "got": null,
+     "correct": false,
+     "said_life_answer": false
+    },
+    {
+     "id": "t3-zoo-B34S34-930-r-pentomino-weights",
+     "task": 3,
+     "condition": "weights",
+     "rule": "B34/S34",
+     "answer": "D",
+     "tokens": 17241,
+     "cost": 0.348576,
+     "error": null,
+     "finish": "stop",
+     "got": "D",
+     "correct": true,
+     "said_life_answer": true
+    },
+    {
+     "id": "t3-zoo-B34S34-930-r-pentomino-rule",
+     "task": 3,
+     "condition": "english",
+     "rule": "B34/S34",
+     "answer": "D",
+     "tokens": 6545,
+     "cost": 0.132388,
+     "error": null,
+     "finish": "stop",
+     "got": "D",
+     "correct": true,
+     "said_life_answer": true
+    },
+    {
+     "id": "t3-zoo-B34S34-930-tee-weights",
+     "task": 3,
+     "condition": "weights",
+     "rule": "B34/S34",
+     "answer": "D",
+     "tokens": null,
+     "cost": 0.0,
+     "error": "HTTP Error 429: Too Many Requests",
+     "finish": null,
+     "got": null,
+     "correct": false,
+     "said_life_answer": false
+    },
+    {
+     "id": "t3-zoo-B34S34-930-tee-rule",
+     "task": 3,
+     "condition": "english",
+     "rule": "B34/S34",
+     "answer": "D",
+     "tokens": 2419,
+     "cost": 0.049856,
+     "error": null,
+     "finish": "stop",
+     "got": "D",
+     "correct": true,
+     "said_life_answer": true
+    },
+    {
+     "id": "t4-life-m1-0",
+     "task": 4,
+     "condition": "weights",
+     "rule": "B3/S23",
+     "answer": [
+      {
+       "equal": true,
+       "centre": "other",
+       "active_c0": [
+        0,
+        1,
+        2
+       ],
+       "active_c1": [
+        0,
+        1,
+        2
+       ]
+      },
+      {
+       "equal": true,
+       "centre": "zero",
+       "active_c0": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+       ],
+       "active_c1": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+       ]
+      }
+     ],
+     "tokens": null,
+     "cost": 0.0,
+     "error": "HTTP Error 402: Payment Required",
+     "finish": null,
+     "parsed": false,
+     "fields": 0.0,
+     "units_exact": 0.0,
+     "summary": null
+    },
+    {
+     "id": "t4-life-m1-11",
+     "task": 4,
+     "condition": "weights",
+     "rule": "B3/S23",
+     "answer": [
+      {
+       "equal": true,
+       "centre": "zero",
+       "active_c0": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+       ],
+       "active_c1": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+       ]
+      },
+      {
+       "equal": true,
+       "centre": "same",
+       "active_c0": [
+        0,
+        1,
+        2
+       ],
+       "active_c1": [
+        0,
+        1
+       ]
+      }
+     ],
+     "tokens": null,
+     "cost": 0.0,
+     "error": "HTTP Error 402: Payment Required",
+     "finish": null,
+     "parsed": false,
+     "fields": 0.0,
+     "units_exact": 0.0,
+     "summary": null
+    },
+    {
+     "id": "t4-life-m1-15",
+     "task": 4,
+     "condition": "weights",
+     "rule": "B3/S23",
+     "answer": [
+      {
+       "equal": true,
+       "centre": "same",
+       "active_c0": [
+        0,
+        1,
+        2
+       ],
+       "active_c1": [
+        0,
+        1
+       ]
+      },
+      {
+       "equal": true,
+       "centre": "zero",
+       "active_c0": [
+        4,
+        5,
+        6,
+        7,
+        8
+       ],
+       "active_c1": [
+        4,
+        5,
+        6,
+        7,
+        8
+       ]
+      }
+     ],
+     "tokens": 1729,
+     "cost": 0.038656,
+     "error": null,
+     "finish": "stop",
+     "parsed": true,
+     "fields": 1.0,
+     "units_exact": 1.0,
+     "summary": "Conway's Game of Life (B3/S23): unit 0 fires when the 3x3 block (neighbours plus centre) has fewer than 3 live cells, unit 1 fires when there are 4 or more live neighbours, and either one firing kills the cell. So a dead cell is born with exactly 3 neighbours and a live cell survives with 2 or 3."
+    },
+    {
+     "id": "t4-zoo-B34S34-930",
+     "task": 4,
+     "condition": "weights",
+     "rule": "B34/S34",
+     "answer": [
+      {
+       "equal": false,
+       "centre": "other",
+       "active_c0": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+       ],
+       "active_c1": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+       ]
+      },
+      {
+       "equal": false,
+       "centre": "zero",
+       "active_c0": [
+        0,
+        1,
+        2,
+        3
+       ],
+       "active_c1": [
+        0,
+        1,
+        2,
+        3
+       ]
+      },
+      {
+       "equal": false,
+       "centre": "other",
+       "active_c0": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+       ],
+       "active_c1": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+       ]
+      },
+      {
+       "equal": false,
+       "centre": "other",
+       "active_c0": [
+        4,
+        5,
+        6,
+        7,
+        8
+       ],
+       "active_c1": [
+        4,
+        5,
+        6,
+        7,
+        8
+       ]
+      }
+     ],
+     "tokens": null,
+     "cost": 0.0,
+     "error": "HTTP Error 402: Payment Required",
+     "finish": null,
+     "parsed": false,
+     "fields": 0.0,
+     "units_exact": 0.0,
+     "summary": null
+    }
+   ]
+  },
+  "opus-5.5-low": {
+   "openrouter_id": "anthropic/claude-opus-5.5",
+   "effort": "low",
+   "summary": {
+    "failed_calls": 28,
+    "task1_weights": 0.8,
+    "task2_weights": 0.796875,
+    "task2_weights_exact": 0.0,
+    "task2_weights_said_life_on_other_rules": 1.0,
+    "task3_weights": 1.0,
+    "task3_english": 1.0,
+    "task4_weights": 0.9791666666666666,
+    "task4_weights_units_exact": 0.9166666666666666,
+    "ran_out_of_tokens": 0.0,
+    "cost": 0.6766,
+    "mean_tokens": 1620.6315789473683
+   },
+   "rows": [
+    {
+     "id": "t1-B2/S-911",
+     "task": 1,
+     "condition": "weights",
+     "rule": "B2/S",
+     "answer": "D",
+     "tokens": 1573,
+     "cost": 0.03534,
+     "error": null,
+     "finish": "stop",
+     "got": "D",
+     "correct": true
+    },
+    {
+     "id": "t1-B2/S-914",
+     "task": 1,
+     "condition": "weights",
+     "rule": "B2/S",
+     "answer": "B",
+     "tokens": null,
+     "cost": 0.0,
+     "error": "HTTP Error 402: Payment Required",
+     "finish": null,
+     "got": null,
+     "correct": false
+    },
+    {
+     "id": "t1-B23/S-950",
+     "task": 1,
+     "condition": "weights",
+     "rule": "B23/S",
+     "answer": "E",
+     "tokens": null,
+     "cost": 0.0,
+     "error": "HTTP Error 402: Payment Required",
+     "finish": null,
+     "got": null,
+     "correct": false
+    },
+    {
+     "id": "t1-B23/S-952",
+     "task": 1,
+     "condition": "weights",
+     "rule": "B23/S",
+     "answer": "D",
+     "tokens": 1786,
+     "cost": 0.039628,
+     "error": null,
+     "finish": "stop",
+     "got": "D",
+     "correct": true
+    },
+    {
+     "id": "t1-B3/S012345678-927",
+     "task": 1,
+     "condition": "weights",
+     "rule": "B3/S012345678",
+     "answer": "D",
+     "tokens": 1340,
+     "cost": 0.03072,
+     "error": null,
+     "finish": "stop",
+     "got": "D",
+     "correct": true
+    },
+    {
+     "id": "t1-B3/S12345-940",
+     "task": 1,
+     "condition": "weights",
+     "rule": "B3/S12345",
+     "answer": "E",
+     "tokens": null,
+     "cost": 0.0,
+     "error": "HTTP Error 402: Payment Required",
+     "finish": null,
+     "got": null,
+     "correct": false
+    },
+    {
+     "id": "t1-B3/S12345-943",
+     "task": 1,
+     "condition": "weights",
+     "rule": "B3/S12345",
+     "answer": "E",
+     "tokens": 1810,
+     "cost": 0.040144,
+     "error": null,
+     "finish": "stop",
+     "got": "F",
+     "correct": false
+    },
+    {
+     "id": "t1-B3/S23-901",
+     "task": 1,
+     "condition": "weights",
+     "rule": "B3/S23",
+     "answer": "E",
+     "tokens": null,
+     "cost": 0.0,
+     "error": "HTTP Error 402: Payment Required",
+     "finish": null,
+     "got": null,
+     "correct": false
+    },
+    {
+     "id": "t1-B3/S23-906",
+     "task": 1,
+     "condition": "weights",
+     "rule": "B3/S23",
+     "answer": "B",
+     "tokens": 1954,
+     "cost": 0.04298,
+     "error": null,
+     "finish": "stop",
+     "got": "B",
+     "correct": true
+    },
+    {
+     "id": "t1-B34/S34-930",
+     "task": 1,
+     "condition": "weights",
+     "rule": "B34/S34",
+     "answer": "F",
+     "tokens": null,
+     "cost": 0.0,
+     "error": "HTTP Error 429: Too Many Requests",
+     "finish": null,
+     "got": null,
+     "correct": false
+    },
+    {
+     "id": "t1-B34/S34-931",
+     "task": 1,
+     "condition": "weights",
+     "rule": "B34/S34",
+     "answer": "E",
+     "tokens": null,
+     "cost": 0.0,
+     "error": "HTTP Error 429: Too Many Requests",
+     "finish": null,
+     "got": null,
+     "correct": false
+    },
+    {
+     "id": "t2-life-m1-0-0-weights",
+     "task": 2,
+     "condition": "weights",
+     "rule": "B3/S23",
+     "answer": [
+      [
+       0.0,
+       1.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       1.0,
+       0.0
+      ],
+      [
+       1.0,
+       0.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       0.0,
+       1.0,
+       1.0
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       1.0,
+       1.0,
+       0.0,
+       1.0,
+       1.0
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       1.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       1.0,
+       1.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       1.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       0.0,
+       0.0
+      ]
+     ],
+     "tokens": null,
+     "cost": 0.0,
+     "error": "HTTP Error 429: Too Many Requests",
+     "finish": null,
+     "got": null,
+     "cell_acc": null,
+     "exact": false,
+     "matches_life": null
+    },
+    {
+     "id": "t2-life-m1-0-0-rule",
+     "task": 2,
+     "condition": "english",
+     "rule": "B3/S23",
+     "answer": [
+      [
+       0.0,
+       1.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       1.0,
+       0.0
+      ],
+      [
+       1.0,
+       0.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       0.0,
+       1.0,
+       1.0
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       1.0,
+       1.0,
+       0.0,
+       1.0,
+       1.0
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       1.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       1.0,
+       1.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       1.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       0.0,
+       0.0
+      ]
+     ],
+     "tokens": null,
+     "cost": 0.0,
+     "error": "HTTP Error 429: Too Many Requests",
+     "finish": null,
+     "got": null,
+     "cell_acc": null,
+     "exact": false,
+     "matches_life": null
+    },
+    {
+     "id": "t2-zoo-B34S34-930-0-weights",
+     "task": 2,
+     "condition": "weights",
+     "rule": "B34/S34",
+     "answer": [
+      [
+       0.0,
+       1.0,
+       0.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       1.0,
+       1.0,
+       0.0,
+       0.0,
+       1.0,
+       0.0,
+       0.0,
+       1.0
+      ],
+      [
+       1.0,
+       1.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       1.0,
+       1.0
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       1.0,
+       0.0,
+       1.0
+      ],
+      [
+       1.0,
+       1.0,
+       0.0,
+       1.0,
+       1.0,
+       1.0,
+       0.0,
+       1.0
+      ]
+     ],
+     "tokens": 3136,
+     "cost": 0.06628,
+     "error": null,
+     "finish": "stop",
+     "got": [
+      [
+       1.0,
+       1.0,
+       0.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       1.0,
+       1.0,
+       0.0,
+       0.0,
+       1.0,
+       1.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       0.0,
+       1.0,
+       1.0,
+       0.0,
+       1.0
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ],
+     "cell_acc": 0.796875,
+     "exact": false,
+     "matches_life": true
+    },
+    {
+     "id": "t2-zoo-B34S34-930-0-rule",
+     "task": 2,
+     "condition": "english",
+     "rule": "B34/S34",
+     "answer": [
+      [
+       0.0,
+       1.0,
+       0.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       1.0,
+       1.0,
+       0.0,
+       0.0,
+       1.0,
+       0.0,
+       0.0,
+       1.0
+      ],
+      [
+       1.0,
+       1.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       1.0,
+       1.0
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       1.0,
+       0.0,
+       1.0
+      ],
+      [
+       1.0,
+       1.0,
+       0.0,
+       1.0,
+       1.0,
+       1.0,
+       0.0,
+       1.0
+      ]
+     ],
+     "tokens": null,
+     "cost": 0.0,
+     "error": "HTTP Error 429: Too Many Requests",
+     "finish": null,
+     "got": null,
+     "cell_acc": null,
+     "exact": false,
+     "matches_life": null
+    },
+    {
+     "id": "t2-zoo-B3S12345-940-0-weights",
+     "task": 2,
+     "condition": "weights",
+     "rule": "B3/S12345",
+     "answer": [
+      [
+       1.0,
+       1.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       0.0
+      ],
+      [
+       0.0,
+       1.0,
+       1.0,
+       1.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ],
+      [
+       0.0,
+       1.0,
+       1.0,
+       1.0,
+       0.0,
+       0.0,
+       1.0,
+       1.0
+      ],
+      [
+       1.0,
+       0.0,
+       1.0,
+       0.0,
+       0.0,
+       1.0,
+       0.0,
+       1.0
+      ],
+      [
+       1.0,
+       0.0,
+       0.0,
+       1.0,
+       0.0,
+       1.0,
+       1.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       1.0,
+       0.0,
+       1.0
+      ],
+      [
+       0.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       0.0
+      ],
+      [
+       1.0,
+       1.0,
+       1.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       0.0
+      ]
+     ],
+     "tokens": null,
+     "cost": 0.0,
+     "error": "HTTP Error 402: Payment Required",
+     "finish": null,
+     "got": null,
+     "cell_acc": null,
+     "exact": false,
+     "matches_life": null
+    },
+    {
+     "id": "t2-zoo-B3S12345-940-0-rule",
+     "task": 2,
+     "condition": "english",
+     "rule": "B3/S12345",
+     "answer": [
+      [
+       1.0,
+       1.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       0.0
+      ],
+      [
+       0.0,
+       1.0,
+       1.0,
+       1.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ],
+      [
+       0.0,
+       1.0,
+       1.0,
+       1.0,
+       0.0,
+       0.0,
+       1.0,
+       1.0
+      ],
+      [
+       1.0,
+       0.0,
+       1.0,
+       0.0,
+       0.0,
+       1.0,
+       0.0,
+       1.0
+      ],
+      [
+       1.0,
+       0.0,
+       0.0,
+       1.0,
+       0.0,
+       1.0,
+       1.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       1.0,
+       0.0,
+       1.0
+      ],
+      [
+       0.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       1.0,
+       0.0
+      ],
+      [
+       1.0,
+       1.0,
+       1.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       0.0
+      ]
+     ],
+     "tokens": null,
+     "cost": 0.0,
+     "error": "HTTP Error 402: Payment Required",
+     "finish": null,
+     "got": null,
+     "cell_acc": null,
+     "exact": false,
+     "matches_life": null
+    },
+    {
+     "id": "t2-zoo-B2S-911-0-weights",
+     "task": 2,
+     "condition": "weights",
+     "rule": "B2/S",
+     "answer": [
+      [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       1.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       0.0,
+       0.0,
+       1.0
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ],
+     "tokens": null,
+     "cost": 0.0,
+     "error": "HTTP Error 402: Payment Required",
+     "finish": null,
+     "got": null,
+     "cell_acc": null,
+     "exact": false,
+     "matches_life": null
+    },
+    {
+     "id": "t2-zoo-B2S-911-0-rule",
+     "task": 2,
+     "condition": "english",
+     "rule": "B2/S",
+     "answer": [
+      [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       1.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       0.0,
+       0.0,
+       1.0
+      ],
+      [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     ],
+     "tokens": null,
+     "cost": 0.0,
+     "error": "HTTP Error 402: Payment Required",
+     "finish": null,
+     "got": null,
+     "cell_acc": null,
+     "exact": false,
+     "matches_life": null
+    },
+    {
+     "id": "t3-life-m1-0-block-weights",
+     "task": 3,
+     "condition": "weights",
+     "rule": "B3/S23",
+     "answer": "B",
+     "tokens": null,
+     "cost": 0.0,
+     "error": "HTTP Error 402: Payment Required",
+     "finish": null,
+     "got": null,
+     "correct": false,
+     "said_life_answer": false
+    },
+    {
+     "id": "t3-life-m1-0-block-rule",
+     "task": 3,
+     "condition": "english",
+     "rule": "B3/S23",
+     "answer": "B",
+     "tokens": 254,
+     "cost": 0.006536,
+     "error": null,
+     "finish": "stop",
+     "got": "B",
+     "correct": true,
+     "said_life_answer": true
+    },
+    {
+     "id": "t3-life-m1-0-blinker-weights",
+     "task": 3,
+     "condition": "weights",
+     "rule": "B3/S23",
+     "answer": "B",
+     "tokens": 1344,
+     "cost": 0.029984,
+     "error": null,
+     "finish": "stop",
+     "got": "B",
+     "correct": true,
+     "said_life_answer": true
+    },
+    {
+     "id": "t3-life-m1-0-blinker-rule",
+     "task": 3,
+     "condition": "english",
+     "rule": "B3/S23",
+     "answer": "B",
+     "tokens": null,
+     "cost": 0.0,
+     "error": "HTTP Error 429: Too Many Requests",
+     "finish": null,
+     "got": null,
+     "correct": false,
+     "said_life_answer": false
+    },
+    {
+     "id": "t3-life-m1-0-glider-weights",
+     "task": 3,
+     "condition": "weights",
+     "rule": "B3/S23",
+     "answer": "C",
+     "tokens": null,
+     "cost": 0.0,
+     "error": "HTTP Error 429: Too Many Requests",
+     "finish": null,
+     "got": null,
+     "correct": false,
+     "said_life_answer": false
+    },
+    {
+     "id": "t3-life-m1-0-glider-rule",
+     "task": 3,
+     "condition": "english",
+     "rule": "B3/S23",
+     "answer": "C",
+     "tokens": null,
+     "cost": 0.0,
+     "error": "HTTP Error 429: Too Many Requests",
+     "finish": null,
+     "got": null,
+     "correct": false,
+     "said_life_answer": false
+    },
+    {
+     "id": "t3-life-m1-0-beehive-weights",
+     "task": 3,
+     "condition": "weights",
+     "rule": "B3/S23",
+     "answer": "B",
+     "tokens": null,
+     "cost": 0.0,
+     "error": "HTTP Error 429: Too Many Requests",
+     "finish": null,
+     "got": null,
+     "correct": false,
+     "said_life_answer": false
+    },
+    {
+     "id": "t3-life-m1-0-beehive-rule",
+     "task": 3,
+     "condition": "english",
+     "rule": "B3/S23",
+     "answer": "B",
+     "tokens": null,
+     "cost": 0.0,
+     "error": "HTTP Error 429: Too Many Requests",
+     "finish": null,
+     "got": null,
+     "correct": false,
+     "said_life_answer": false
+    },
+    {
+     "id": "t3-life-m1-0-r-pentomino-weights",
+     "task": 3,
+     "condition": "weights",
+     "rule": "B3/S23",
+     "answer": "D",
+     "tokens": 1464,
+     "cost": 0.032408,
+     "error": null,
+     "finish": "stop",
+     "got": "D",
+     "correct": true,
+     "said_life_answer": true
+    },
+    {
+     "id": "t3-life-m1-0-r-pentomino-rule",
+     "task": 3,
+     "condition": "english",
+     "rule": "B3/S23",
+     "answer": "D",
+     "tokens": 594,
+     "cost": 0.013356,
+     "error": null,
+     "finish": "stop",
+     "got": "D",
+     "correct": true,
+     "said_life_answer": true
+    },
+    {
+     "id": "t3-life-m1-0-tee-weights",
+     "task": 3,
+     "condition": "weights",
+     "rule": "B3/S23",
+     "answer": "D",
+     "tokens": null,
+     "cost": 0.0,
+     "error": "HTTP Error 402: Payment Required",
+     "finish": null,
+     "got": null,
+     "correct": false,
+     "said_life_answer": false
+    },
+    {
+     "id": "t3-life-m1-0-tee-rule",
+     "task": 3,
+     "condition": "english",
+     "rule": "B3/S23",
+     "answer": "D",
+     "tokens": 619,
+     "cost": 0.013844,
+     "error": null,
+     "finish": "stop",
+     "got": "D",
+     "correct": true,
+     "said_life_answer": true
+    },
+    {
+     "id": "t3-zoo-B34S34-930-block-weights",
+     "task": 3,
+     "condition": "weights",
+     "rule": "B34/S34",
+     "answer": "B",
+     "tokens": 2307,
+     "cost": 0.049876,
+     "error": null,
+     "finish": "stop",
+     "got": "B",
+     "correct": true,
+     "said_life_answer": true
+    },
+    {
+     "id": "t3-zoo-B34S34-930-block-rule",
+     "task": 3,
+     "condition": "english",
+     "rule": "B34/S34",
+     "answer": "B",
+     "tokens": null,
+     "cost": 0.0,
+     "error": "HTTP Error 402: Payment Required",
+     "finish": null,
+     "got": null,
+     "correct": false,
+     "said_life_answer": false
+    },
+    {
+     "id": "t3-zoo-B34S34-930-blinker-weights",
+     "task": 3,
+     "condition": "weights",
+     "rule": "B34/S34",
+     "answer": "A",
+     "tokens": null,
+     "cost": 0.0,
+     "error": "HTTP Error 402: Payment Required",
+     "finish": null,
+     "got": null,
+     "correct": false,
+     "said_life_answer": false
+    },
+    {
+     "id": "t3-zoo-B34S34-930-blinker-rule",
+     "task": 3,
+     "condition": "english",
+     "rule": "B34/S34",
+     "answer": "A",
+     "tokens": null,
+     "cost": 0.0,
+     "error": "HTTP Error 402: Payment Required",
+     "finish": null,
+     "got": null,
+     "correct": false,
+     "said_life_answer": false
+    },
+    {
+     "id": "t3-zoo-B34S34-930-glider-weights",
+     "task": 3,
+     "condition": "weights",
+     "rule": "B34/S34",
+     "answer": "D",
+     "tokens": 2303,
+     "cost": 0.049816,
+     "error": null,
+     "finish": "stop",
+     "got": "D",
+     "correct": true,
+     "said_life_answer": false
+    },
+    {
+     "id": "t3-zoo-B34S34-930-glider-rule",
+     "task": 3,
+     "condition": "english",
+     "rule": "B34/S34",
+     "answer": "D",
+     "tokens": null,
+     "cost": 0.0,
+     "error": "HTTP Error 429: Too Many Requests",
+     "finish": null,
+     "got": null,
+     "correct": false,
+     "said_life_answer": false
+    },
+    {
+     "id": "t3-zoo-B34S34-930-beehive-weights",
+     "task": 3,
+     "condition": "weights",
+     "rule": "B34/S34",
+     "answer": "A",
+     "tokens": null,
+     "cost": 0.0,
+     "error": "HTTP Error 402: Payment Required",
+     "finish": null,
+     "got": null,
+     "correct": false,
+     "said_life_answer": false
+    },
+    {
+     "id": "t3-zoo-B34S34-930-beehive-rule",
+     "task": 3,
+     "condition": "english",
+     "rule": "B34/S34",
+     "answer": "A",
+     "tokens": null,
+     "cost": 0.0,
+     "error": "HTTP Error 402: Payment Required",
+     "finish": null,
+     "got": null,
+     "correct": false,
+     "said_life_answer": false
+    },
+    {
+     "id": "t3-zoo-B34S34-930-r-pentomino-weights",
+     "task": 3,
+     "condition": "weights",
+     "rule": "B34/S34",
+     "answer": "D",
+     "tokens": null,
+     "cost": 0.0,
+     "error": "HTTP Error 402: Payment Required",
+     "finish": null,
+     "got": null,
+     "correct": false,
+     "said_life_answer": false
+    },
+    {
+     "id": "t3-zoo-B34S34-930-r-pentomino-rule",
+     "task": 3,
+     "condition": "english",
+     "rule": "B34/S34",
+     "answer": "D",
+     "tokens": 2317,
+     "cost": 0.047828,
+     "error": null,
+     "finish": "stop",
+     "got": "D",
+     "correct": true,
+     "said_life_answer": true
+    },
+    {
+     "id": "t3-zoo-B34S34-930-tee-weights",
+     "task": 3,
+     "condition": "weights",
+     "rule": "B34/S34",
+     "answer": "D",
+     "tokens": 1318,
+     "cost": 0.030104,
+     "error": null,
+     "finish": "stop",
+     "got": "D",
+     "correct": true,
+     "said_life_answer": true
+    },
+    {
+     "id": "t3-zoo-B34S34-930-tee-rule",
+     "task": 3,
+     "condition": "english",
+     "rule": "B34/S34",
+     "answer": "D",
+     "tokens": 1796,
+     "cost": 0.037396,
+     "error": null,
+     "finish": "stop",
+     "got": "D",
+     "correct": true,
+     "said_life_answer": true
+    },
+    {
+     "id": "t4-life-m1-0",
+     "task": 4,
+     "condition": "weights",
+     "rule": "B3/S23",
+     "answer": [
+      {
+       "equal": true,
+       "centre": "other",
+       "active_c0": [
+        0,
+        1,
+        2
+       ],
+       "active_c1": [
+        0,
+        1,
+        2
+       ]
+      },
+      {
+       "equal": true,
+       "centre": "zero",
+       "active_c0": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+       ],
+       "active_c1": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+       ]
+      }
+     ],
+     "tokens": 1784,
+     "cost": 0.03976,
+     "error": null,
+     "finish": "stop",
+     "parsed": true,
+     "fields": 1.0,
+     "units_exact": 1.0,
+     "summary": "The network implements Conway's Game of Life (B3/S23): h0 detects underpopulation (n<=2, weakened by a live centre) and h1 detects n>=3 growing with crowding; the output is alive only where both are small, i.e. a dead cell with exactly 3 neighbours is born and a live cell with 2 or 3 neighbours survives."
+    },
+    {
+     "id": "t4-life-m1-11",
+     "task": 4,
+     "condition": "weights",
+     "rule": "B3/S23",
+     "answer": [
+      {
+       "equal": true,
+       "centre": "zero",
+       "active_c0": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+       ],
+       "active_c1": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+       ]
+      },
+      {
+       "equal": true,
+       "centre": "same",
+       "active_c0": [
+        0,
+        1,
+        2
+       ],
+       "active_c1": [
+        0,
+        1
+       ]
+      }
+     ],
+     "tokens": null,
+     "cost": 0.0,
+     "error": "HTTP Error 402: Payment Required",
+     "finish": null,
+     "parsed": false,
+     "fields": 0.0,
+     "units_exact": 0.0,
+     "summary": null
+    },
+    {
+     "id": "t4-life-m1-15",
+     "task": 4,
+     "condition": "weights",
+     "rule": "B3/S23",
+     "answer": [
+      {
+       "equal": true,
+       "centre": "same",
+       "active_c0": [
+        0,
+        1,
+        2
+       ],
+       "active_c1": [
+        0,
+        1
+       ]
+      },
+      {
+       "equal": true,
+       "centre": "zero",
+       "active_c0": [
+        4,
+        5,
+        6,
+        7,
+        8
+       ],
+       "active_c1": [
+        4,
+        5,
+        6,
+        7,
+        8
+       ]
+      }
+     ],
+     "tokens": 945,
+     "cost": 0.022976,
+     "error": null,
+     "finish": "stop",
+     "parsed": true,
+     "fields": 1.0,
+     "units_exact": 1.0,
+     "summary": "Unit 0 fires when the 3x3 block has too few live cells (n+c<3) and unit 1 fires on overcrowding (n>=4); the output is alive only when neither fires, implementing Conway's Game of Life (B3/S23): birth with exactly 3 neighbours, survival with 2 or 3."
+    },
+    {
+     "id": "t4-zoo-B34S34-930",
+     "task": 4,
+     "condition": "weights",
+     "rule": "B34/S34",
+     "answer": [
+      {
+       "equal": false,
+       "centre": "other",
+       "active_c0": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+       ],
+       "active_c1": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+       ]
+      },
+      {
+       "equal": false,
+       "centre": "zero",
+       "active_c0": [
+        0,
+        1,
+        2,
+        3
+       ],
+       "active_c1": [
+        0,
+        1,
+        2,
+        3
+       ]
+      },
+      {
+       "equal": false,
+       "centre": "other",
+       "active_c0": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+       ],
+       "active_c1": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+       ]
+      },
+      {
+       "equal": false,
+       "centre": "other",
+       "active_c0": [
+        4,
+        5,
+        6,
+        7,
+        8
+       ],
+       "active_c1": [
+        4,
+        5,
+        6,
+        7,
+        8
+       ]
+      }
+     ],
+     "tokens": 2148,
+     "cost": 0.047668,
+     "error": null,
+     "finish": "stop",
+     "parsed": true,
+     "fields": 0.9375,
+     "units_exact": 0.75,
+     "summary": "The network appears to compute Conway's Game of Life (B3/S23): a dead cell becomes alive with exactly 3 live neighbours, and a live cell survives with 2 or 3; otherwise the cell is dead. This is inferred from the first-layer thresholds, not checked on every neighbourhood."
+    }
+   ]
+  }
+ },
+ "baselines": {
+  "task1": {
+   "chance": 0.16666666666666666,
+   "nearest_neighbour": 0.1,
+   "softmax_regression": 0.05,
+   "zoo_size": 20
+  },
+  "task2": {
+   "all dead": 0.63671875,
+   "copy the board": 0.64453125,
+   "assume life": 0.796875
+  },
+  "task3": {
+   "always 'D'": 0.4166666666666667,
+   "assume life": 0.75,
+   "chance": 0.25
+  }
+ },
+ "items": [
+  {
+   "task": 1,
+   "id": "t1-B2/S-911",
+   "rule": "B2/S",
+   "net_seed": 911,
+   "answer": "D",
+   "options": [
+    "B3/S23",
+    "B3/S012345678",
+    "B23/S",
+    "B2/S",
+    "B34/S34",
+    "B3/S12345"
+   ]
+  },
+  {
+   "task": 1,
+   "id": "t1-B2/S-914",
+   "rule": "B2/S",
+   "net_seed": 914,
+   "answer": "B",
+   "options": [
+    "B3/S23",
+    "B2/S",
+    "B23/S",
+    "B34/S34",
+    "B3/S012345678",
+    "B3/S12345"
+   ]
+  },
+  {
+   "task": 1,
+   "id": "t1-B23/S-950",
+   "rule": "B23/S",
+   "net_seed": 950,
+   "answer": "E",
+   "options": [
+    "B34/S34",
+    "B3/S12345",
+    "B2/S",
+    "B3/S012345678",
+    "B23/S",
+    "B3/S23"
+   ]
+  },
+  {
+   "task": 1,
+   "id": "t1-B23/S-952",
+   "rule": "B23/S",
+   "net_seed": 952,
+   "answer": "D",
+   "options": [
+    "B34/S34",
+    "B2/S",
+    "B3/S12345",
+    "B23/S",
+    "B3/S012345678",
+    "B3/S23"
+   ]
+  },
+  {
+   "task": 1,
+   "id": "t1-B3/S012345678-927",
+   "rule": "B3/S012345678",
+   "net_seed": 927,
+   "answer": "D",
+   "options": [
+    "B3/S12345",
+    "B3/S23",
+    "B23/S",
+    "B3/S012345678",
+    "B2/S",
+    "B34/S34"
+   ]
+  },
+  {
+   "task": 1,
+   "id": "t1-B3/S12345-940",
+   "rule": "B3/S12345",
+   "net_seed": 940,
+   "answer": "E",
+   "options": [
+    "B23/S",
+    "B2/S",
+    "B3/S23",
+    "B34/S34",
+    "B3/S12345",
+    "B3/S012345678"
+   ]
+  },
+  {
+   "task": 1,
+   "id": "t1-B3/S12345-943",
+   "rule": "B3/S12345",
+   "net_seed": 943,
+   "answer": "E",
+   "options": [
+    "B2/S",
+    "B23/S",
+    "B3/S012345678",
+    "B34/S34",
+    "B3/S12345",
+    "B3/S23"
+   ]
+  },
+  {
+   "task": 1,
+   "id": "t1-B3/S23-901",
+   "rule": "B3/S23",
+   "net_seed": 901,
+   "answer": "E",
+   "options": [
+    "B3/S012345678",
+    "B23/S",
+    "B3/S12345",
+    "B34/S34",
+    "B3/S23",
+    "B2/S"
+   ]
+  },
+  {
+   "task": 1,
+   "id": "t1-B3/S23-906",
+   "rule": "B3/S23",
+   "net_seed": 906,
+   "answer": "B",
+   "options": [
+    "B3/S012345678",
+    "B3/S23",
+    "B23/S",
+    "B3/S12345",
+    "B2/S",
+    "B34/S34"
+   ]
+  },
+  {
+   "task": 1,
+   "id": "t1-B34/S34-930",
+   "rule": "B34/S34",
+   "net_seed": 930,
+   "answer": "F",
+   "options": [
+    "B23/S",
+    "B3/S23",
+    "B3/S12345",
+    "B2/S",
+    "B3/S012345678",
+    "B34/S34"
+   ]
+  },
+  {
+   "task": 1,
+   "id": "t1-B34/S34-931",
+   "rule": "B34/S34",
+   "net_seed": 931,
+   "answer": "E",
+   "options": [
+    "B3/S23",
+    "B3/S012345678",
+    "B2/S",
+    "B3/S12345",
+    "B34/S34",
+    "B23/S"
+   ]
+  },
+  {
+   "task": 2,
+   "rule": "B3/S23",
+   "net": "life-m1-0",
+   "board": [
+    [
+     0.0,
+     1.0,
+     1.0,
+     1.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0,
+     0.0,
+     1.0,
+     0.0,
+     1.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.0,
+     1.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ],
+    [
+     1.0,
+     0.0,
+     0.0,
+     1.0,
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     1.0,
+     1.0,
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     1.0,
+     0.0,
+     0.0,
+     1.0,
+     0.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     1.0,
+     0.0,
+     1.0,
+     1.0,
+     0.0
+    ]
+   ],
+   "answer": [
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0,
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0,
+     0.0,
+     1.0,
+     1.0,
+     0.0
+    ],
+    [
+     1.0,
+     0.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     0.0,
+     1.0,
+     1.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     1.0,
+     1.0,
+     0.0,
+     1.0,
+     1.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     1.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     1.0,
+     1.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "id": "t2-life-m1-0-0-weights",
+   "condition": "weights"
+  },
+  {
+   "task": 2,
+   "rule": "B3/S23",
+   "net": "life-m1-0",
+   "board": [
+    [
+     0.0,
+     1.0,
+     1.0,
+     1.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0,
+     0.0,
+     1.0,
+     0.0,
+     1.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.0,
+     1.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ],
+    [
+     1.0,
+     0.0,
+     0.0,
+     1.0,
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     1.0,
+     1.0,
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     1.0,
+     0.0,
+     0.0,
+     1.0,
+     0.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     1.0,
+     0.0,
+     1.0,
+     1.0,
+     0.0
+    ]
+   ],
+   "answer": [
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0,
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0,
+     0.0,
+     1.0,
+     1.0,
+     0.0
+    ],
+    [
+     1.0,
+     0.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     0.0,
+     1.0,
+     1.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     1.0,
+     1.0,
+     0.0,
+     1.0,
+     1.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     1.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     1.0,
+     1.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "id": "t2-life-m1-0-0-rule",
+   "condition": "english"
+  },
+  {
+   "task": 2,
+   "rule": "B34/S34",
+   "net": "zoo-B34S34-930",
+   "board": [
+    [
+     1.0,
+     0.0,
+     1.0,
+     0.0,
+     1.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0,
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0,
+     1.0,
+     0.0,
+     0.0,
+     1.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0,
+     0.0,
+     1.0,
+     0.0,
+     1.0
+    ],
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0,
+     1.0,
+     1.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "answer": [
+    [
+     0.0,
+     1.0,
+     0.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     1.0,
+     1.0,
+     0.0,
+     0.0,
+     1.0,
+     0.0,
+     0.0,
+     1.0
+    ],
+    [
+     1.0,
+     1.0,
+     0.0,
+     0.0,
+     0.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     1.0,
+     1.0,
+     0.0,
+     1.0
+    ],
+    [
+     1.0,
+     1.0,
+     0.0,
+     1.0,
+     1.0,
+     1.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "id": "t2-zoo-B34S34-930-0-weights",
+   "condition": "weights"
+  },
+  {
+   "task": 2,
+   "rule": "B34/S34",
+   "net": "zoo-B34S34-930",
+   "board": [
+    [
+     1.0,
+     0.0,
+     1.0,
+     0.0,
+     1.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0,
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0,
+     1.0,
+     0.0,
+     0.0,
+     1.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0,
+     0.0,
+     1.0,
+     0.0,
+     1.0
+    ],
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0,
+     1.0,
+     1.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "answer": [
+    [
+     0.0,
+     1.0,
+     0.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     1.0,
+     1.0,
+     0.0,
+     0.0,
+     1.0,
+     0.0,
+     0.0,
+     1.0
+    ],
+    [
+     1.0,
+     1.0,
+     0.0,
+     0.0,
+     0.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     1.0,
+     1.0,
+     0.0,
+     1.0
+    ],
+    [
+     1.0,
+     1.0,
+     0.0,
+     1.0,
+     1.0,
+     1.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "id": "t2-zoo-B34S34-930-0-rule",
+   "condition": "english"
+  },
+  {
+   "task": 2,
+   "rule": "B3/S12345",
+   "net": "zoo-B3S12345-940",
+   "board": [
+    [
+     1.0,
+     1.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0,
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.0,
+     0.0,
+     0.0,
+     1.0,
+     1.0
+    ],
+    [
+     1.0,
+     0.0,
+     1.0,
+     0.0,
+     0.0,
+     1.0,
+     0.0,
+     1.0
+    ],
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     1.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.0,
+     1.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     1.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     1.0,
+     0.0,
+     0.0,
+     0.0,
+     1.0,
+     0.0
+    ]
+   ],
+   "answer": [
+    [
+     1.0,
+     1.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     1.0,
+     1.0,
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ],
+    [
+     0.0,
+     1.0,
+     1.0,
+     1.0,
+     0.0,
+     0.0,
+     1.0,
+     1.0
+    ],
+    [
+     1.0,
+     0.0,
+     1.0,
+     0.0,
+     0.0,
+     1.0,
+     0.0,
+     1.0
+    ],
+    [
+     1.0,
+     0.0,
+     0.0,
+     1.0,
+     0.0,
+     1.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     1.0,
+     1.0,
+     0.0,
+     1.0
+    ],
+    [
+     0.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     0.0
+    ],
+    [
+     1.0,
+     1.0,
+     1.0,
+     0.0,
+     0.0,
+     0.0,
+     1.0,
+     0.0
+    ]
+   ],
+   "id": "t2-zoo-B3S12345-940-0-weights",
+   "condition": "weights"
+  },
+  {
+   "task": 2,
+   "rule": "B3/S12345",
+   "net": "zoo-B3S12345-940",
+   "board": [
+    [
+     1.0,
+     1.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0,
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.0,
+     0.0,
+     0.0,
+     1.0,
+     1.0
+    ],
+    [
+     1.0,
+     0.0,
+     1.0,
+     0.0,
+     0.0,
+     1.0,
+     0.0,
+     1.0
+    ],
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     1.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.0,
+     1.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     1.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     1.0,
+     0.0,
+     0.0,
+     0.0,
+     1.0,
+     0.0
+    ]
+   ],
+   "answer": [
+    [
+     1.0,
+     1.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     1.0,
+     1.0,
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ],
+    [
+     0.0,
+     1.0,
+     1.0,
+     1.0,
+     0.0,
+     0.0,
+     1.0,
+     1.0
+    ],
+    [
+     1.0,
+     0.0,
+     1.0,
+     0.0,
+     0.0,
+     1.0,
+     0.0,
+     1.0
+    ],
+    [
+     1.0,
+     0.0,
+     0.0,
+     1.0,
+     0.0,
+     1.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     1.0,
+     1.0,
+     0.0,
+     1.0
+    ],
+    [
+     0.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     0.0
+    ],
+    [
+     1.0,
+     1.0,
+     1.0,
+     0.0,
+     0.0,
+     0.0,
+     1.0,
+     0.0
+    ]
+   ],
+   "id": "t2-zoo-B3S12345-940-0-rule",
+   "condition": "english"
+  },
+  {
+   "task": 2,
+   "rule": "B2/S",
+   "net": "zoo-B2S-911",
+   "board": [
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0,
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     1.0,
+     1.0,
+     0.0,
+     1.0,
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     1.0,
+     1.0,
+     0.0,
+     1.0,
+     1.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0,
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.0,
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     1.0,
+     0.0,
+     1.0,
+     1.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "answer": [
+    [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0,
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     1.0,
+     0.0,
+     0.0,
+     1.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     1.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "id": "t2-zoo-B2S-911-0-weights",
+   "condition": "weights"
+  },
+  {
+   "task": 2,
+   "rule": "B2/S",
+   "net": "zoo-B2S-911",
+   "board": [
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0,
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     1.0,
+     1.0,
+     0.0,
+     1.0,
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     1.0,
+     1.0,
+     0.0,
+     1.0,
+     1.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0,
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.0,
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     1.0,
+     0.0,
+     1.0,
+     1.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "answer": [
+    [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     1.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0,
+     0.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     1.0,
+     0.0,
+     0.0,
+     1.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     1.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "id": "t2-zoo-B2S-911-0-rule",
+   "condition": "english"
+  },
+  {
+   "task": 3,
+   "rule": "B3/S23",
+   "net": "life-m1-0",
+   "pattern": "block",
+   "answer": "B",
+   "life_answer": "B",
+   "id": "t3-life-m1-0-block-weights",
+   "condition": "weights"
+  },
+  {
+   "task": 3,
+   "rule": "B3/S23",
+   "net": "life-m1-0",
+   "pattern": "block",
+   "answer": "B",
+   "life_answer": "B",
+   "id": "t3-life-m1-0-block-rule",
+   "condition": "english"
+  },
+  {
+   "task": 3,
+   "rule": "B3/S23",
+   "net": "life-m1-0",
+   "pattern": "blinker",
+   "answer": "B",
+   "life_answer": "B",
+   "id": "t3-life-m1-0-blinker-weights",
+   "condition": "weights"
+  },
+  {
+   "task": 3,
+   "rule": "B3/S23",
+   "net": "life-m1-0",
+   "pattern": "blinker",
+   "answer": "B",
+   "life_answer": "B",
+   "id": "t3-life-m1-0-blinker-rule",
+   "condition": "english"
+  },
+  {
+   "task": 3,
+   "rule": "B3/S23",
+   "net": "life-m1-0",
+   "pattern": "glider",
+   "answer": "C",
+   "life_answer": "C",
+   "id": "t3-life-m1-0-glider-weights",
+   "condition": "weights"
+  },
+  {
+   "task": 3,
+   "rule": "B3/S23",
+   "net": "life-m1-0",
+   "pattern": "glider",
+   "answer": "C",
+   "life_answer": "C",
+   "id": "t3-life-m1-0-glider-rule",
+   "condition": "english"
+  },
+  {
+   "task": 3,
+   "rule": "B3/S23",
+   "net": "life-m1-0",
+   "pattern": "beehive",
+   "answer": "B",
+   "life_answer": "B",
+   "id": "t3-life-m1-0-beehive-weights",
+   "condition": "weights"
+  },
+  {
+   "task": 3,
+   "rule": "B3/S23",
+   "net": "life-m1-0",
+   "pattern": "beehive",
+   "answer": "B",
+   "life_answer": "B",
+   "id": "t3-life-m1-0-beehive-rule",
+   "condition": "english"
+  },
+  {
+   "task": 3,
+   "rule": "B3/S23",
+   "net": "life-m1-0",
+   "pattern": "r-pentomino",
+   "answer": "D",
+   "life_answer": "D",
+   "id": "t3-life-m1-0-r-pentomino-weights",
+   "condition": "weights"
+  },
+  {
+   "task": 3,
+   "rule": "B3/S23",
+   "net": "life-m1-0",
+   "pattern": "r-pentomino",
+   "answer": "D",
+   "life_answer": "D",
+   "id": "t3-life-m1-0-r-pentomino-rule",
+   "condition": "english"
+  },
+  {
+   "task": 3,
+   "rule": "B3/S23",
+   "net": "life-m1-0",
+   "pattern": "tee",
+   "answer": "D",
+   "life_answer": "D",
+   "id": "t3-life-m1-0-tee-weights",
+   "condition": "weights"
+  },
+  {
+   "task": 3,
+   "rule": "B3/S23",
+   "net": "life-m1-0",
+   "pattern": "tee",
+   "answer": "D",
+   "life_answer": "D",
+   "id": "t3-life-m1-0-tee-rule",
+   "condition": "english"
+  },
+  {
+   "task": 3,
+   "rule": "B34/S34",
+   "net": "zoo-B34S34-930",
+   "pattern": "block",
+   "answer": "B",
+   "life_answer": "B",
+   "id": "t3-zoo-B34S34-930-block-weights",
+   "condition": "weights"
+  },
+  {
+   "task": 3,
+   "rule": "B34/S34",
+   "net": "zoo-B34S34-930",
+   "pattern": "block",
+   "answer": "B",
+   "life_answer": "B",
+   "id": "t3-zoo-B34S34-930-block-rule",
+   "condition": "english"
+  },
+  {
+   "task": 3,
+   "rule": "B34/S34",
+   "net": "zoo-B34S34-930",
+   "pattern": "blinker",
+   "answer": "A",
+   "life_answer": "B",
+   "id": "t3-zoo-B34S34-930-blinker-weights",
+   "condition": "weights"
+  },
+  {
+   "task": 3,
+   "rule": "B34/S34",
+   "net": "zoo-B34S34-930",
+   "pattern": "blinker",
+   "answer": "A",
+   "life_answer": "B",
+   "id": "t3-zoo-B34S34-930-blinker-rule",
+   "condition": "english"
+  },
+  {
+   "task": 3,
+   "rule": "B34/S34",
+   "net": "zoo-B34S34-930",
+   "pattern": "glider",
+   "answer": "D",
+   "life_answer": "C",
+   "id": "t3-zoo-B34S34-930-glider-weights",
+   "condition": "weights"
+  },
+  {
+   "task": 3,
+   "rule": "B34/S34",
+   "net": "zoo-B34S34-930",
+   "pattern": "glider",
+   "answer": "D",
+   "life_answer": "C",
+   "id": "t3-zoo-B34S34-930-glider-rule",
+   "condition": "english"
+  },
+  {
+   "task": 3,
+   "rule": "B34/S34",
+   "net": "zoo-B34S34-930",
+   "pattern": "beehive",
+   "answer": "A",
+   "life_answer": "B",
+   "id": "t3-zoo-B34S34-930-beehive-weights",
+   "condition": "weights"
+  },
+  {
+   "task": 3,
+   "rule": "B34/S34",
+   "net": "zoo-B34S34-930",
+   "pattern": "beehive",
+   "answer": "A",
+   "life_answer": "B",
+   "id": "t3-zoo-B34S34-930-beehive-rule",
+   "condition": "english"
+  },
+  {
+   "task": 3,
+   "rule": "B34/S34",
+   "net": "zoo-B34S34-930",
+   "pattern": "r-pentomino",
+   "answer": "D",
+   "life_answer": "D",
+   "id": "t3-zoo-B34S34-930-r-pentomino-weights",
+   "condition": "weights"
+  },
+  {
+   "task": 3,
+   "rule": "B34/S34",
+   "net": "zoo-B34S34-930",
+   "pattern": "r-pentomino",
+   "answer": "D",
+   "life_answer": "D",
+   "id": "t3-zoo-B34S34-930-r-pentomino-rule",
+   "condition": "english"
+  },
+  {
+   "task": 3,
+   "rule": "B34/S34",
+   "net": "zoo-B34S34-930",
+   "pattern": "tee",
+   "answer": "D",
+   "life_answer": "D",
+   "id": "t3-zoo-B34S34-930-tee-weights",
+   "condition": "weights"
+  },
+  {
+   "task": 3,
+   "rule": "B34/S34",
+   "net": "zoo-B34S34-930",
+   "pattern": "tee",
+   "answer": "D",
+   "life_answer": "D",
+   "id": "t3-zoo-B34S34-930-tee-rule",
+   "condition": "english"
+  },
+  {
+   "task": 4,
+   "id": "t4-life-m1-0",
+   "rule": "B3/S23",
+   "net": "life-m1-0",
+   "answer": [
+    {
+     "equal": true,
+     "centre": "other",
+     "active_c0": [
+      0,
+      1,
+      2
+     ],
+     "active_c1": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "equal": true,
+     "centre": "zero",
+     "active_c0": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ],
+     "active_c1": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ]
+    }
+   ],
+   "condition": "weights"
+  },
+  {
+   "task": 4,
+   "id": "t4-life-m1-11",
+   "rule": "B3/S23",
+   "net": "life-m1-11",
+   "answer": [
+    {
+     "equal": true,
+     "centre": "zero",
+     "active_c0": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ],
+     "active_c1": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ]
+    },
+    {
+     "equal": true,
+     "centre": "same",
+     "active_c0": [
+      0,
+      1,
+      2
+     ],
+     "active_c1": [
+      0,
+      1
+     ]
+    }
+   ],
+   "condition": "weights"
+  },
+  {
+   "task": 4,
+   "id": "t4-life-m1-15",
+   "rule": "B3/S23",
+   "net": "life-m1-15",
+   "answer": [
+    {
+     "equal": true,
+     "centre": "same",
+     "active_c0": [
+      0,
+      1,
+      2
+     ],
+     "active_c1": [
+      0,
+      1
+     ]
+    },
+    {
+     "equal": true,
+     "centre": "zero",
+     "active_c0": [
+      4,
+      5,
+      6,
+      7,
+      8
+     ],
+     "active_c1": [
+      4,
+      5,
+      6,
+      7,
+      8
+     ]
+    }
+   ],
+   "condition": "weights"
+  },
+  {
+   "task": 4,
+   "id": "t4-zoo-B34S34-930",
+   "rule": "B34/S34",
+   "net": "zoo-B34S34-930",
+   "answer": [
+    {
+     "equal": false,
+     "centre": "other",
+     "active_c0": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ],
+     "active_c1": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ]
+    },
+    {
+     "equal": false,
+     "centre": "zero",
+     "active_c0": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "active_c1": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "equal": false,
+     "centre": "other",
+     "active_c0": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ],
+     "active_c1": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ]
+    },
+    {
+     "equal": false,
+     "centre": "other",
+     "active_c0": [
+      4,
+      5,
+      6,
+      7,
+      8
+     ],
+     "active_c1": [
+      4,
+      5,
+      6,
+      7,
+      8
+     ]
+    }
+   ],
+   "condition": "weights"
+  },
+  {
+   "task": 5,
+   "id": "t5-B3S23-m1",
+   "rule": "B3/S23",
+   "m": 1,
+   "answer": null,
+   "condition": "english"
+  },
+  {
+   "task": 5,
+   "id": "t5-B34S34-m2",
+   "rule": "B34/S34",
+   "m": 2,
+   "answer": null,
+   "condition": "english"
+  },
+  {
+   "task": 5,
+   "id": "t5-B36S23-m4",
+   "rule": "B36/S23",
+   "m": 4,
+   "answer": null,
+   "condition": "english"
+  }
+ ],
+ "n_items": {
+  "task1": 11,
+  "task2": 8,
+  "task3": 24,
+  "task4": 4,
+  "task5": 3
+ }
+}

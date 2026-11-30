@@ -1,0 +1,452 @@
+{
+ "definitions": {
+  "size": 16,
+  "box": 6,
+  "cap": 1000,
+  "pmax": 128,
+  "families": 3000,
+  "epochs": 10,
+  "seeds": [
+   0,
+   1
+  ]
+ },
+ "pair_counts": {
+  "test / one-cell move": {
+   "pairs": 2688,
+   "A longer": 1131,
+   "B longer": 1279,
+   "tie": 278,
+   "unresolved": 0
+  },
+  "train / one-cell move": {
+   "pairs": 12624,
+   "A longer": 5653,
+   "B longer": 5581,
+   "tie": 1390,
+   "unresolved": 0
+  },
+  "val / one-cell move": {
+   "pairs": 2688,
+   "A longer": 1149,
+   "B longer": 1250,
+   "tie": 289,
+   "unresolved": 0
+  },
+  "test / same count, different pattern": {
+   "pairs": 216,
+   "A longer": 104,
+   "B longer": 104,
+   "tie": 8,
+   "unresolved": 0
+  },
+  "train / same count, different pattern": {
+   "pairs": 1043,
+   "A longer": 508,
+   "B longer": 502,
+   "tie": 33,
+   "unresolved": 0
+  },
+  "val / same count, different pattern": {
+   "pairs": 217,
+   "A longer": 116,
+   "B longer": 98,
+   "tie": 3,
+   "unresolved": 0
+  },
+  "stress / r-pentomino": {
+   "pairs": 26,
+   "A longer": 24,
+   "B longer": 1,
+   "tie": 1,
+   "unresolved": 0
+  }
+ },
+ "models": {
+  "route 4 predictor, as is": {
+   "val / one-cell move": {
+    "right": 1221,
+    "wrong": 1178,
+    "model_ties": 0,
+    "accuracy": 0.509
+   },
+   "val / same count, different pattern": {
+    "right": 108,
+    "wrong": 106,
+    "model_ties": 0,
+    "accuracy": 0.5047
+   },
+   "val / all": {
+    "right": 1329,
+    "wrong": 1284,
+    "model_ties": 0,
+    "accuracy": 0.5086
+   },
+   "test / one-cell move": {
+    "right": 1206,
+    "wrong": 1204,
+    "model_ties": 0,
+    "accuracy": 0.5004
+   },
+   "test / same count, different pattern": {
+    "right": 119,
+    "wrong": 89,
+    "model_ties": 0,
+    "accuracy": 0.5721
+   },
+   "test / all": {
+    "right": 1325,
+    "wrong": 1293,
+    "model_ties": 0,
+    "accuracy": 0.5061
+   },
+   "stress / r-pentomino, 8 orientations": {
+    "right": 60,
+    "wrong": 140,
+    "model_ties": 0,
+    "accuracy": 0.3
+   }
+  },
+  "route 4 hand features, as is": {
+   "val / one-cell move": {
+    "right": 1231,
+    "wrong": 1148,
+    "model_ties": 20,
+    "accuracy": 0.5174
+   },
+   "val / same count, different pattern": {
+    "right": 106,
+    "wrong": 108,
+    "model_ties": 0,
+    "accuracy": 0.4953
+   },
+   "val / all": {
+    "right": 1337,
+    "wrong": 1256,
+    "model_ties": 20,
+    "accuracy": 0.5156
+   },
+   "test / one-cell move": {
+    "right": 1243,
+    "wrong": 1148,
+    "model_ties": 19,
+    "accuracy": 0.5199
+   },
+   "test / same count, different pattern": {
+    "right": 126,
+    "wrong": 82,
+    "model_ties": 0,
+    "accuracy": 0.6058
+   },
+   "test / all": {
+    "right": 1369,
+    "wrong": 1230,
+    "model_ties": 19,
+    "accuracy": 0.5267
+   },
+   "stress / r-pentomino, 8 orientations": {
+    "right": 64,
+    "wrong": 136,
+    "model_ties": 0,
+    "accuracy": 0.32
+   }
+  },
+  "hand features, trained on pairs": {
+   "val / one-cell move": {
+    "right": 1351,
+    "wrong": 1028,
+    "model_ties": 20,
+    "accuracy": 0.5679
+   },
+   "val / same count, different pattern": {
+    "right": 122,
+    "wrong": 92,
+    "model_ties": 0,
+    "accuracy": 0.5701
+   },
+   "val / all": {
+    "right": 1473,
+    "wrong": 1120,
+    "model_ties": 20,
+    "accuracy": 0.5681
+   },
+   "test / one-cell move": {
+    "right": 1327,
+    "wrong": 1064,
+    "model_ties": 19,
+    "accuracy": 0.555
+   },
+   "test / same count, different pattern": {
+    "right": 128,
+    "wrong": 80,
+    "model_ties": 0,
+    "accuracy": 0.6154
+   },
+   "test / all": {
+    "right": 1455,
+    "wrong": 1144,
+    "model_ties": 19,
+    "accuracy": 0.5598
+   },
+   "stress / r-pentomino, 8 orientations": {
+    "right": 104,
+    "wrong": 96,
+    "model_ties": 0,
+    "accuracy": 0.52
+   }
+  },
+  "direct, seed 0": {
+   "val / one-cell move": {
+    "right": 1301,
+    "wrong": 1098,
+    "model_ties": 0,
+    "accuracy": 0.5423
+   },
+   "val / same count, different pattern": {
+    "right": 113,
+    "wrong": 101,
+    "model_ties": 0,
+    "accuracy": 0.528
+   },
+   "val / all": {
+    "right": 1414,
+    "wrong": 1199,
+    "model_ties": 0,
+    "accuracy": 0.5411
+   },
+   "test / one-cell move": {
+    "right": 1278,
+    "wrong": 1132,
+    "model_ties": 0,
+    "accuracy": 0.5303
+   },
+   "test / same count, different pattern": {
+    "right": 125,
+    "wrong": 83,
+    "model_ties": 0,
+    "accuracy": 0.601
+   },
+   "test / all": {
+    "right": 1403,
+    "wrong": 1215,
+    "model_ties": 0,
+    "accuracy": 0.5359
+   },
+   "stress / r-pentomino, 8 orientations": {
+    "right": 156,
+    "wrong": 44,
+    "model_ties": 0,
+    "accuracy": 0.78
+   }
+  },
+  "direct, seed 1": {
+   "val / one-cell move": {
+    "right": 1239,
+    "wrong": 1160,
+    "model_ties": 0,
+    "accuracy": 0.5165
+   },
+   "val / same count, different pattern": {
+    "right": 117,
+    "wrong": 97,
+    "model_ties": 0,
+    "accuracy": 0.5467
+   },
+   "val / all": {
+    "right": 1356,
+    "wrong": 1257,
+    "model_ties": 0,
+    "accuracy": 0.5189
+   },
+   "test / one-cell move": {
+    "right": 1256,
+    "wrong": 1154,
+    "model_ties": 0,
+    "accuracy": 0.5212
+   },
+   "test / same count, different pattern": {
+    "right": 128,
+    "wrong": 80,
+    "model_ties": 0,
+    "accuracy": 0.6154
+   },
+   "test / all": {
+    "right": 1384,
+    "wrong": 1234,
+    "model_ties": 0,
+    "accuracy": 0.5286
+   },
+   "stress / r-pentomino, 8 orientations": {
+    "right": 122,
+    "wrong": 78,
+    "model_ties": 0,
+    "accuracy": 0.61
+   }
+  },
+  "intermediate, seed 0": {
+   "val / one-cell move": {
+    "right": 1308,
+    "wrong": 1091,
+    "model_ties": 0,
+    "accuracy": 0.5452
+   },
+   "val / same count, different pattern": {
+    "right": 120,
+    "wrong": 94,
+    "model_ties": 0,
+    "accuracy": 0.5607
+   },
+   "val / all": {
+    "right": 1428,
+    "wrong": 1185,
+    "model_ties": 0,
+    "accuracy": 0.5465
+   },
+   "test / one-cell move": {
+    "right": 1352,
+    "wrong": 1058,
+    "model_ties": 0,
+    "accuracy": 0.561
+   },
+   "test / same count, different pattern": {
+    "right": 129,
+    "wrong": 79,
+    "model_ties": 0,
+    "accuracy": 0.6202
+   },
+   "test / all": {
+    "right": 1481,
+    "wrong": 1137,
+    "model_ties": 0,
+    "accuracy": 0.5657
+   },
+   "stress / r-pentomino, 8 orientations": {
+    "right": 144,
+    "wrong": 56,
+    "model_ties": 0,
+    "accuracy": 0.72
+   }
+  },
+  "intermediate, seed 1": {
+   "val / one-cell move": {
+    "right": 1310,
+    "wrong": 1089,
+    "model_ties": 0,
+    "accuracy": 0.5461
+   },
+   "val / same count, different pattern": {
+    "right": 125,
+    "wrong": 89,
+    "model_ties": 0,
+    "accuracy": 0.5841
+   },
+   "val / all": {
+    "right": 1435,
+    "wrong": 1178,
+    "model_ties": 0,
+    "accuracy": 0.5492
+   },
+   "test / one-cell move": {
+    "right": 1337,
+    "wrong": 1073,
+    "model_ties": 0,
+    "accuracy": 0.5548
+   },
+   "test / same count, different pattern": {
+    "right": 123,
+    "wrong": 85,
+    "model_ties": 0,
+    "accuracy": 0.5913
+   },
+   "test / all": {
+    "right": 1460,
+    "wrong": 1158,
+    "model_ties": 0,
+    "accuracy": 0.5577
+   },
+   "stress / r-pentomino, 8 orientations": {
+    "right": 166,
+    "wrong": 34,
+    "model_ties": 0,
+    "accuracy": 0.83
+   }
+  }
+ },
+ "existing_route4_rung": {
+  "train_boards": 5981,
+  "test_boards": 1193,
+  "threshold": 29.0,
+  "net_accuracy": 0.907,
+  "hand_feature_accuracy": 0.904,
+  "majority_baseline": 0.5,
+  "net_prediction_spread": 0.4224
+ },
+ "best_new_model": "intermediate, seed 0",
+ "improved_over_baselines": true,
+ "intervention": [
+  {
+   "pairs": 300,
+   "layer": 2,
+   "region": {
+    "toward": 292,
+    "flipped": 134,
+    "median_fraction_of_gap_moved": 0.9936
+   },
+   "control": {
+    "toward": 125,
+    "flipped": 26,
+    "median_fraction_of_gap_moved": 0.0484
+   }
+  },
+  {
+   "pairs": 300,
+   "layer": 5,
+   "region": {
+    "toward": 292,
+    "flipped": 113,
+    "median_fraction_of_gap_moved": 0.9627
+   },
+   "control": {
+    "toward": 191,
+    "flipped": 20,
+    "median_fraction_of_gap_moved": 0.0385
+   }
+  }
+ ],
+ "activity_quartiles": [
+  8.0,
+  21.0,
+  71.0
+ ],
+ "rpentomino": {
+  "activity": 67,
+  "moves": [
+   5,
+   3,
+   9,
+   5,
+   5,
+   5,
+   10,
+   0,
+   10,
+   0,
+   69,
+   4,
+   2,
+   0,
+   5,
+   5,
+   9,
+   0,
+   1,
+   3,
+   6,
+   3,
+   8,
+   6,
+   40,
+   67
+  ]
+ }
+}

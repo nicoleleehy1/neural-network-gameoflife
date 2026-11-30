@@ -415,12 +415,14 @@
    "openrouter_id": "anthropic/claude-fable-5.2",
    "effort": "high",
    "accuracy_by_m": {
-    "32": null
+    "16": 1.0,
+    "32": 0.0
    },
    "n_by_m": {
-    "32": 3
+    "16": 1,
+    "32": 4
    },
-   "cost": 4.2251,
+   "cost": 8.1326,
    "rows": [
     {
      "id": "t1-m32-B2/S-1210",
@@ -433,7 +435,8 @@
      "error": null,
      "finish": "length",
      "got": null,
-     "correct": false
+     "correct": false,
+     "max_tokens": 32000
     },
     {
      "id": "t1-m32-B3/S23-1200",
@@ -446,7 +449,8 @@
      "error": null,
      "finish": "length",
      "got": null,
-     "correct": false
+     "correct": false,
+     "max_tokens": 32000
     },
     {
      "id": "t1-m32-B34/S34-1230",
@@ -459,11 +463,40 @@
      "error": null,
      "finish": "length",
      "got": null,
+     "correct": false,
+     "max_tokens": 32000
+    },
+    {
+     "id": "t1-m16-B3/S23-1100",
+     "task": 1,
+     "condition": "ladder_m16",
+     "rule": "B3/S23",
+     "answer": "F",
+     "tokens": 29368,
+     "cost": 1.219096,
+     "error": null,
+     "finish": "stop",
+     "max_tokens": 32000,
+     "got": "F",
+     "correct": true
+    },
+    {
+     "id": "t1-m32-B3/S23-1200-64k",
+     "task": 1,
+     "condition": "ladder_m32",
+     "rule": "B3/S23",
+     "answer": "F",
+     "tokens": 64000,
+     "cost": 2.688344,
+     "error": null,
+     "finish": "length",
+     "max_tokens": 64000,
+     "got": null,
      "correct": false
     }
    ],
-   "note": "max_tokens 32000; all three calls stopped at the cap with no final answer.",
-   "timeouts": 3
+   "note": "m=32: three calls at a 32k cap and one retry of B3/S23 at 64k, all stopped at the cap with no final answer. m=16: B3/S23 answered correctly in 29,368 tokens.",
+   "timeouts": 4
   },
   "gpt-6.2-astra": {
    "openrouter_id": "openai/gpt-6.2-astra",

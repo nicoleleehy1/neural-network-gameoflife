@@ -49,7 +49,7 @@ as converged only if it predicts every cell of 50 unseen boards correctly.
 | `results/` | the numbers, as json, for the figures to read |
 | `weights/` | networks that converged, kept so figures and later experiments use the same ones |
 | `tests/` | the checks that would have caught every bug this code has had |
-| `figures/` | the phase 1 plots |
+| `figures/` | the phase 1 and phase 2 plots |
 | `llm/` | stage 4: the weight-reading tasks, baselines, OpenRouter runner, and every model answer in `llm/cache/` |
 
 ## Running it
@@ -71,9 +71,11 @@ python -m llm.run --models haiku-5.5        # tasks 1 to 5
 python -m llm.run --hard --models haiku-5.5 # disguised weights and the m = 4 zoo
 python -m llm.run --ladder --models haiku-5.5
 
-# phase 1 (local, no API calls)
+# phases 1 and 2 (local, no API calls)
 python experiments/phase1_mechanism.py      # ~20 min
 python experiments/phase1_plots.py
+python experiments/phase2_fate_pairs.py     # ~1.5 h
+python experiments/phase2_plots.py
 ```
 
 ## Findings so far
@@ -450,6 +452,102 @@ unit at a spread of 0.24, and ends at 0.21: it gets every decision right with
 no unit that is a pure count. One run that never became exact (seed 903)
 formed a clean unit anyway. So in these runs a clean counter usually comes
 before exactness, but it is neither necessary (910) nor sufficient (903).
+
+## Phase 2: telling apart two boards with the same density
+
+Route 4's classifier reads the live density and little else. This builds a
+benchmark where density cannot help and asks whether a model can use the
+arrangement instead (`life/pairs.py`, `experiments/phase2_fate_pairs.py`,
+numbers in `results/phase2_fate_pairs.json`, figure in
+`figures/phase2_fate_pairs.png`).
+
+**Definitions, fixed before training.** 16 x 16 wrapping board; each pattern is
+a random arrangement in a 6 x 6 box in the middle. A board's *activity* is the
+number of generations before it first returns to a state it has been in
+(a still life, an oscillator, or a glider that has come round the wrapped
+board), with repeats looked for at every lag up to 128. The cutoff is 1,000
+generations; a board with no repeat by then is unresolved. Board A *stays
+active longer* than B if its activity is larger; equal activities are a tie;
+two unresolved boards are an unresolved pair. Ties and unresolved pairs are
+counted and left out of accuracy. No board reached the cutoff, so there are no
+unresolved pairs. Median activity is 21 generations (quartiles 8 and 71).
+
+**Pairs and splits.** 3,000 random families. A family is a pattern plus up to
+six of its one-cell moves (a live cell moved to an empty neighbouring
+square), so each family gives pairs with the same live count where one cell
+has moved. A second kind of pair joins two different patterns with the same
+live count from the same split. Families whose patterns or moves coincide up
+to rotation and reflection are merged before splitting, so near-duplicates
+always share a split (70 / 15 / 15 by group). Training uses all eight
+rotations and reflections, which do not change activity. The r-pentomino,
+its rotations and reflections, and its 26 one-cell moves are kept out of
+every split and used only as the final stress test.
+
+| split | one-cell-move pairs (A longer / B longer / tie) | different-pattern pairs (A / B / tie) |
+| --- | --- | --- |
+| train | 12,624 (5,653 / 5,581 / 1,390) | 1,043 (508 / 502 / 33) |
+| val | 2,688 (1,149 / 1,250 / 289) | 217 (116 / 98 / 3) |
+| test | 2,688 (1,131 / 1,279 / 278) | 216 (104 / 104 / 8) |
+| stress | r-pentomino vs each of 26 moves: 24 / 1 / 1 | |
+
+**Results on held-out pairs.** Pairwise accuracy on decided test pairs (2,618
+of them; 95% intervals are about plus or minus 0.02 for all pairs and 0.07 for
+the 208 different-pattern pairs). The two new models are the same 6-layer,
+16-channel convolutional scorer, trained 10 epochs on the training pairs with
+a pairwise logistic loss; "intermediate" is also trained to predict the board
+1, 2 and 4 generations ahead. Both see only the starting board at test time.
+
+| model | all test pairs | one-cell move | different pattern | r-pentomino stress (200 = 25 decided pairs x 8 orientations) |
+| --- | --- | --- | --- | --- |
+| route 4 predictor, as is | 0.506 | 0.500 | 0.572 | 0.30 |
+| route 4 hand features, as is | 0.527 | 0.520 | 0.606 | 0.32 |
+| hand features, trained on pairs | 0.560 | 0.555 | 0.615 | 0.52 |
+| direct, seed 0 | 0.536 | 0.530 | 0.601 | 0.78 |
+| direct, seed 1 | 0.529 | 0.521 | 0.615 | 0.61 |
+| intermediate, seed 0 | 0.566 | 0.561 | 0.620 | 0.72 |
+| intermediate, seed 1 | 0.558 | 0.555 | 0.591 | 0.83 |
+
+What each line supports:
+
+- **The existing predictor is at chance on one-cell moves (0.500).** It was
+  trained to read density, and the pairs share it, so this is the route 4
+  result made exact.
+- **Learning how the board evolves helped, a little.** With the same network,
+  data and training, the intermediate model beat the direct one in both seeds
+  on test (0.566 and 0.558 against 0.536 and 0.529, about three intervals'
+  worth of difference) and on validation (0.547 and 0.549 against 0.541 and
+  0.519).
+- **It did not beat a simple baseline trained on the same pairs.** Logistic
+  regression on the differences of nineteen hand features (density and the
+  count of cells in each (state, neighbour count) class) scores 0.560, level
+  with the intermediate model. Everything sits between 0.52 and 0.57: from the
+  starting board alone, which of two same-density boards lasts longer is
+  barely predictable by any of these.
+- **The r-pentomino stress test is lopsided and should be read with that in
+  mind.** The r-pentomino outlasts 24 of its 25 decided one-cell moves, so
+  always picking the r-pentomino scores 0.96. The new models (0.61 to 0.83)
+  rank it above most of its moves where the route 4 models (0.30, 0.32) rank
+  it below, but none reaches the trivial answer.
+
+**Intervention.** The intermediate model (seed 0) narrowly cleared the best
+baseline on test, so the swap test was run on it, on 300 held-out one-cell-move
+pairs it gets right. For each, the region is every cell within two squares of
+where the two simulations first differ after the start; the model's
+activations for board A in that region are written into board B's forward
+pass, and B's score is checked against A's. Control: a region of the same
+shape at a random place.
+
+| layer | region: B's score moved toward A's | region: pair decision flipped | median share of the A-B gap closed | control: moved toward | control: flipped | control: gap closed |
+| --- | --- | --- | --- | --- | --- | --- |
+| 3 of 6 | 292 / 300 | 134 | 0.99 | 125 / 300 | 26 | 0.05 |
+| 6 of 6 | 292 / 300 | 113 | 0.96 | 191 / 300 | 20 | 0.04 |
+
+The model's preference between the two boards comes from the region where
+their futures first diverge, and almost none of it from anywhere else. That is
+close to guaranteed for a convolutional network with mean pooling, since away
+from the moved cell the two boards' activations are identical. It shows the
+model is looking in the right place; it does not show it has learned anything
+about what happens there that the hand features have not.
 
 Numbers above come from the matching files in `results/`.
 

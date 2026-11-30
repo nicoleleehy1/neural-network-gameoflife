@@ -49,6 +49,7 @@ as converged only if it predicts every cell of 50 unseen boards correctly.
 | `results/` | the numbers, as json, for the figures to read |
 | `weights/` | networks that converged, kept so figures and later experiments use the same ones |
 | `tests/` | the checks that would have caught every bug this code has had |
+| `figures/` | the phase 1 plots |
 | `llm/` | stage 4: the weight-reading tasks, baselines, OpenRouter runner, and every model answer in `llm/cache/` |
 
 ## Running it
@@ -69,6 +70,10 @@ python experiments/stage4_ladder.py         # the size ladder, 305 to 17,425 wei
 python -m llm.run --models haiku-5.5        # tasks 1 to 5
 python -m llm.run --hard --models haiku-5.5 # disguised weights and the m = 4 zoo
 python -m llm.run --ladder --models haiku-5.5
+
+# phase 1 (local, no API calls)
+python experiments/phase1_mechanism.py      # ~20 min
+python experiments/phase1_plots.py
 ```
 
 ## Findings so far
@@ -348,6 +353,103 @@ calls cut off by a dropped connection mid-run. The cache keeps only the latest
 answer to each prompt, so the text of Fable's 32k attempt at B3/S23, 2,753
 weights, was replaced by the 64k retry; its cost and result are in
 `results/stage4_ladder_models.json`.
+
+## Phase 1: what the one-step networks learned, on all 512 inputs
+
+A one-step network only ever sees a 3x3 neighbourhood, so the 512 possible
+neighbourhoods are every question it can be asked. `life/exhaustive.py` runs
+a network on all of them and groups them by (centre, live-neighbour count):
+18 groups, 1 to 70 layouts each. Within a group the rule's answer is fixed. A
+network that computes the count gives the same activations to every layout in
+a group; one that computes some other weighted score can still get every
+decision right while its activations move around inside a group. The
+measure is the **layout spread** of a unit: the largest range inside any group
+divided by the range of the group means. It is 0 for a pure function of the
+count. `python experiments/phase1_mechanism.py`, then
+`python experiments/phase1_plots.py`; numbers in `results/phase1_*.json`,
+figures in `figures/`.
+
+**Every converged network is exact on all 512, but only the 25-weight ones are
+pure counters.** All 49 converged Life networks get 512 of 512.
+
+| width | networks | have at least one unit with spread under 0.05 | every live unit under 0.05 | all 512 kept when every unit is replaced by its count-only fit |
+| --- | --- | --- | --- | --- |
+| m=1 | 3 | 3 | 3 | 3 |
+| m=2 | 6 | 5 | 0 | 6 |
+| m=3 | 11 | 7 | 0 | 10 |
+| m=4 | 13 | 5 | 0 | 7 |
+| m=6 | 16 | 6 | 0 | 8 |
+
+At m = 1 both units have spreads of 0.00005 to 0.0008: they are exact functions
+of the count (`figures/phase1_m1_all_512.png` shows every one of the 512
+activations, the min to max of each group, and the head's decision boundary,
+both on the bottleneck and in the plane of the two units). The wider networks
+mix: most keep one or more clean counting units, but the rest carry weighted
+scores whose value depends on which neighbours are alive, with spreads from
+0.1 up to 20 (`figures/phase1_layout_spread.png`). Those still give correct
+decisions, because the head only needs the score on the right side of a
+threshold. Replacing every unit of a wide network with its best linear fit in
+(count, centre) keeps all 512 decisions in 34 of 49 networks and breaks 28 to
+140 of them in the other 15, so in those networks the layout-dependent part is
+doing work, not noise.
+
+**The proposed explanation reproduces every decision at m = 1.** Each first-
+layer unit is either a crowding check, whose input rises with the count and
+which switches on at four or more neighbours, or a company check, whose input
+falls with the count and which switches on when there are too few. In all
+three 25-weight networks they are separate channels, one of each. Replacing
+them with the rest of the network frozen:
+
+| seed | crowding alone | company alone | both |
+| --- | --- | --- | --- |
+| count-only fit, seed 0 | 512, max change in logit 0.011 | 512, 0.068 | 512, 0.068 |
+| count-only fit, seed 11 | 512, 0.011 | 512, 0.012 | 512, 0.012 |
+| count-only fit, seed 15 | 512, 0.007 | 512, 0.003 | 512, 0.007 |
+| textbook, seed 0 | 512, 9.36 | 512, 7.03 | 512, 9.36 |
+| textbook, seed 11 | 512, 0.017 | 512, 0.015 | 512, 0.017 |
+| textbook, seed 15 | 512, 0.013 | 512, 0.009 | 512, 0.013 |
+
+"Textbook" is `gain * relu(n - 3)` for crowding and `gain * relu(3 - n - c)`
+for company, with only the gain fitted. It keeps every decision in all three.
+In seeds 11 and 15 the logits barely move. In seed 0 they move by up to 9.4,
+still on the right side, because that network's company unit weights the
+centre at 0.73 of a neighbour rather than 1, so it sits slightly on for a live
+cell with two neighbours and the head absorbs it. The probabilities change by
+at most 0.0006.
+
+**HighLife: a frozen Life counter mostly cannot add the six-neighbour birth.**
+HighLife (B36/S23) differs from Life only for a dead cell with six
+neighbours, 28 of the 512 layouts, so those are scored on their own. Eight
+runs per arm, 20,000 steps; the first three arms are route 5's, same seeds,
+now kept and tested exhaustively (`figures/phase1_highlife.png`).
+
+| arm | exact on 512 | dead-six right (each run, of 28) | other 484 right (median) |
+| --- | --- | --- | --- |
+| Life's first layer frozen, m=4 | 1/8 | 28, then 0 in all seven others | 484 |
+| random first layer frozen, m=4 | 0/8 | 0 to 4 | 355 |
+| from scratch, m=4 | 2/8 | 8 to 28 | 468.5 |
+| true-count first layer frozen, m=8 | 8/8 | 28 in all | 484 |
+| from scratch, m=8 | 8/8 | 28 in all | 484 |
+
+Seven of the eight frozen-Life-counter runs get everything else right and
+still answer every dead-six case exactly as Life would: the counter carries
+over, and the head built on it cannot carve out a second birth band at this
+width. The true-count oracle is a frozen first layer that is an exact counter,
+`relu(n + c/2 - t)` at sixteen thresholds half a step apart; with it, HighLife
+is learned in all eight runs, every decision depending on (centre, count)
+alone. That shows a count is enough for HighLife given room. It does not
+separate count from width, since from-scratch also gets 8/8 at m = 8.
+
+**When the count forms during training.** The twelve route 6 runs again (m = 3,
+checkpoints every 250 steps), now scored on all 512 instead of on random
+boards (`figures/phase1_forming.png`). Seven runs reach 512 of 512, at steps
+4,000 to 8,750. In six of them a unit with layout spread under 0.05 appeared
+first, by 250 to 3,000 steps. The seventh, seed 910, the run that learned Life
+without a clean counter, reaches 512 at step 6,000 with its most count-like
+unit at a spread of 0.24, and ends at 0.21: it gets every decision right with
+no unit that is a pure count. One run that never became exact (seed 903)
+formed a clean unit anyway. So in these runs a clean counter usually comes
+before exactness, but it is neither necessary (910) nor sufficient (903).
 
 Numbers above come from the matching files in `results/`.
 
